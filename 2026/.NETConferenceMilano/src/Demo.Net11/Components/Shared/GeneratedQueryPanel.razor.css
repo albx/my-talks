@@ -1,0 +1,50 @@
+.generated-query-panel {
+    border: 1px solid #d5d9de;
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+    padding: 1rem;
+}
+
+.generated-query-panel-header {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.generated-query-panel h2 {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.query-command-title {
+    font-size: 0.9rem;
+    margin: 0.75rem 0 0;
+}
+
+.query-note {
+    color: #66717d;
+    margin: 0.75rem 0 0;
+}
+
+.query-empty {
+    color: #66717d;
+    margin: 0.75rem 0 0;
+}
+
+.generated-query-panel pre {
+    background: #f5f6f7;
+    border-radius: 0.25rem;
+    margin: 0.75rem 0 0;
+    overflow: auto;
+    padding: 0.75rem;
+}
+
+.generated-query-panel pre code {
+    color: #20252a;
+    white-space: pre;
+}
+
+.query-error {
+    color: #b02a37;
+    margin: 0.75rem 0 0;
+}

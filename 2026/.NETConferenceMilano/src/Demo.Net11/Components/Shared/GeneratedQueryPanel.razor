@@ -1,0 +1,43 @@
+<section class="generated-query-panel" aria-live="polite">
+    <header class="generated-query-panel-header">
+        <h2>Comandi SQL eseguiti</h2>
+        <button class="btn btn-sm btn-outline-secondary" @onclick="ResetAsync"
+                disabled="@(!HasContent || !OnReset.HasDelegate)">
+            Azzera
+        </button>
+    </header>
+
+    @if (!string.IsNullOrWhiteSpace(Error))
+    {
+        <p class="query-error" role="alert">@Error</p>
+    }
+
+    @if (Commands.Count > 0)
+    {
+        <p class="query-note">Parametri non inclusi; il testo mostra i placeholder SQL.</p>
+        @for (var index = 0; index < Commands.Count; index++)
+        {
+            <h3 class="query-command-title">Comando @(index + 1)</h3>
+            <pre><code>@Commands[index]</code></pre>
+        }
+    }
+    else if (string.IsNullOrWhiteSpace(Error))
+    {
+        <p class="query-empty">Esegui un'operazione per visualizzare qui i comandi SQL.</p>
+    }
+</section>
+
+@code {
+    [Parameter]
+    public IReadOnlyList<string> Commands { get; set; } = Array.Empty<string>();
+
+    [Parameter]
+    public string? Error { get; set; }
+
+    [Parameter]
+    public EventCallback OnReset { get; set; }
+
+    private bool HasContent => Commands.Count > 0 || !string.IsNullOrWhiteSpace(Error);
+
+    private Task ResetAsync() => OnReset.InvokeAsync();
+}

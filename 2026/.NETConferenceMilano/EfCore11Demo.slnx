@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Demo.Data.FixtureGenerator/Demo.Data.FixtureGenerator.csproj" />
+    <Project Path="src/Demo.Data/Demo.Data.csproj" />
+    <Project Path="src/Demo.Net10/Demo.Net10.csproj" />
+    <Project Path="src/Demo.Net11/Demo.Net11.csproj" />
+    <Project Path="src/Demo.ServiceDefaults/Demo.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>

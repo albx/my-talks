@@ -1,0 +1,311 @@
+@page "/complex-types"
+@using Microsoft.EntityFrameworkCore
+@inject IDbContextFactory<DemoDbContext> ContextFactory
+@inject QueryCommandInterceptor CommandInterceptor
+@inject Microsoft.Extensions.Logging.ILogger<ComplexTypes> Logger
+
+<PageTitle>Complex types</PageTitle>
+
+<h1>Complex types</h1>
+<p>
+    EF Core 11 mappa codice e dettagli come complex types anche nella gerarchia TPT.
+    EF Core 10 mantiene codice e marca come proprietà scalari e serializza le specifiche JSON
+    con un value converter.
+</p>
+
+<div class="alert alert-info">
+    Il codice del prodotto e la marca sono colonne indicizzate in entrambe le versioni.
+    Le specifiche mostrano invece la differenza fra JSON mappato come complex type in EF11
+    e JSON convertito come valore in EF10.
+</div>
+
+<section class="card mb-4">
+    <div class="card-body">
+        <h2 class="h4">Carica un prodotto per codice</h2>
+        <p>Il risultato include campi annidati del codice, dei dettagli e delle specifiche.</p>
+        <div class="input-group mb-3">
+            <label class="input-group-text" for="product-code">Codice</label>
+            <input id="product-code" class="form-control" @bind="_productCode" />
+            <button class="btn btn-primary" @onclick="LoadProductAsync" disabled="@_isLoading">
+                Carica
+            </button>
+        </div>
+
+        @if (_productResults.Count > 0)
+        {
+            <div class="table-responsive">
+                <table class="table table-sm">
+                    <thead>
+                        <tr>
+                            <th>Codice</th><th>Prodotto</th><th>Marca</th><th>Materiale</th>
+                            <th>Dimensioni (cm)</th><th>Manutenzione</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in _productResults)
+                        {
+                            <tr>
+                                <td>@product.Code</td>
+                                <td>@product.Name</td>
+                                <td>@product.Brand</td>
+                                <td>@product.Material</td>
+                                <td>@product.Length x @product.Width x @product.Height</td>
+                                <td>@(product.CareInstructions ?? "-")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+
+        @if (_productMessage is not null)
+        {
+            <p class="mb-0">@_productMessage</p>
+        }
+    </div>
+</section>
+
+<section class="card mb-4">
+    <div class="card-body">
+        <h2 class="h4">Filtra per materiale delle specifiche</h2>
+        <p>
+            Questa azione prova intenzionalmente il filtro server-side sul valore JSON convertito.
+            EF Core 10 non traduce il percorso annidato; la pagina mostra il limite senza interrompere il circuito.
+        </p>
+        <div class="input-group mb-3">
+            <label class="input-group-text" for="spec-material">Materiale</label>
+            <select id="spec-material" class="form-select" @bind="_selectedMaterial">
+                @foreach (var material in Materials)
+                {
+                    <option value="@material">@material</option>
+                }
+            </select>
+            <button class="btn btn-primary" @onclick="FindByMaterialAsync" disabled="@_isLoading">
+                Prova filtro server-side
+            </button>
+        </div>
+
+        @if (_materialResults.Count > 0)
+        {
+            <div class="table-responsive">
+                <table class="table table-sm">
+                    <thead>
+                        <tr><th>Codice</th><th>Prodotto</th><th>Marca</th><th>Materiale</th></tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in _materialResults)
+                        {
+                            <tr>
+                                <td>@product.Code</td>
+                                <td>@product.Name</td>
+                                <td>@product.Brand</td>
+                                <td>@product.Material</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+
+        @if (_materialMessage is not null)
+        {
+            <p class="mb-0">@_materialMessage</p>
+        }
+    </div>
+</section>
+
+@if (_isLoading)
+{
+    <p role="status">Esecuzione della query...</p>
+}
+
+<GeneratedQueryPanel Commands="@_sqlCommands" Error="@_queryError" OnReset="ResetQueryPanel" />
+
+@code {
+    private static readonly string[] Materials =
+    [
+        "acciaio inox",
+        "alluminio",
+        "alluminio anodizzato",
+        "alluminio e policarbonato",
+        "contenuto digitale",
+        "lega leggera",
+        "materiale riciclato",
+        "nylon riciclato",
+        "nylon ripstop",
+        "pelle scamosciata",
+        "poliestere tecnico",
+        "polimero rinforzato",
+        "tessuto impermeabile"
+    ];
+
+    private string _productCode = "OUT-0001";
+    private string _selectedMaterial = "nylon ripstop";
+    private bool _isLoading;
+    private string? _queryError;
+    private string? _productMessage;
+    private string? _materialMessage;
+    private List<string> _sqlCommands = [];
+    private List<ProductResult> _productResults = [];
+    private List<MaterialResult> _materialResults = [];
+
+    private async Task LoadProductAsync()
+    {
+        var code = _productCode.Trim();
+        if (string.IsNullOrWhiteSpace(code))
+        {
+            ShowInputError("Inserisci un codice prodotto.");
+            return;
+        }
+
+        await RunQueryAsync(async () =>
+        {
+            await using var context = await ContextFactory.CreateDbContextAsync();
+            var query = context.Products
+                .AsNoTracking()
+                .Where(product => product.ProductCode == code)
+                .Select(product => new
+                {
+                    product.ProductCode,
+                    product.Name,
+                    product.Brand,
+                    product.Specifications
+                });
+
+            var rows = await ExecuteAndCaptureAsync(context, query);
+            _productResults = rows
+                .Select(product => new ProductResult(
+                    product.ProductCode,
+                    product.Name,
+                    product.Brand,
+                    product.Specifications.Material,
+                    product.Specifications.Dimensions.LengthCentimeters,
+                    product.Specifications.Dimensions.WidthCentimeters,
+                    product.Specifications.Dimensions.HeightCentimeters,
+                    product.Specifications.CareInstructions))
+                .ToList();
+            _productMessage = _productResults.Count == 0 ? "Nessun prodotto trovato." : null;
+        });
+    }
+
+    private async Task FindByMaterialAsync()
+    {
+        var material = _selectedMaterial;
+        await RunQueryAsync(async () =>
+        {
+            await using var context = await ContextFactory.CreateDbContextAsync();
+            var query = context.Products
+                .AsNoTracking()
+                .Where(product => product.Specifications.Material == material)
+                .OrderBy(product => product.ProductCode)
+                .Select(product => new MaterialResult(
+                    product.ProductCode,
+                    product.Name,
+                    product.Brand,
+                    product.Specifications.Material))
+                .Take(20);
+
+            try
+            {
+                _materialResults = await ExecuteAndCaptureAsync(context, query);
+            }
+            catch (InvalidOperationException exception) when (
+                exception.Message.Contains("could not be translated", StringComparison.OrdinalIgnoreCase))
+            {
+                Logger.LogInformation(
+                    exception,
+                    "EF Core 10 cannot translate the JSON member filter; no SQL command was executed.");
+                _queryError =
+                    $"Limite atteso di EF Core 10: il filtro su Specifications.Material non è traducibile. " +
+                    $"Nessun comando SQL è stato eseguito. {exception.Message}";
+                _materialMessage = "Limite riprodotto: nessun comando SQL è stato eseguito.";
+                return;
+            }
+
+            _materialMessage = _materialResults.Count == 0
+                ? "Nessun prodotto trovato."
+                : $"Filtro applicato dal database; visualizzati {_materialResults.Count} risultati al massimo.";
+        });
+    }
+
+    private async Task<List<T>> ExecuteAndCaptureAsync<T>(DemoDbContext context, IQueryable<T> query)
+    {
+        using var capture = CommandInterceptor.BeginCapture(context);
+        try
+        {
+            return await query.ToListAsync();
+        }
+        finally
+        {
+            _sqlCommands = capture.Complete().ToList();
+        }
+    }
+
+    private async Task RunQueryAsync(Func<Task> query)
+    {
+        if (_isLoading)
+        {
+            return;
+        }
+
+        ClearResults();
+        _sqlCommands = [];
+        _queryError = null;
+        _isLoading = true;
+
+        try
+        {
+            await query();
+        }
+        catch (Exception exception)
+        {
+            Logger.LogError(exception, "La query della pagina Complex types non è riuscita.");
+            _queryError = _sqlCommands.Count == 0
+                ? $"Nessun comando SQL è stato completato. {exception.Message}"
+                : $"{exception.GetType().Name}: {exception.Message}";
+        }
+        finally
+        {
+            _isLoading = false;
+        }
+    }
+
+    private void ShowInputError(string message)
+    {
+        if (_isLoading)
+        {
+            return;
+        }
+
+        ClearResults();
+        _sqlCommands = [];
+        _queryError = message;
+    }
+
+    private void ClearResults()
+    {
+        _productResults = [];
+        _materialResults = [];
+        _productMessage = null;
+        _materialMessage = null;
+    }
+
+    private Task ResetQueryPanel()
+    {
+        _sqlCommands = [];
+        _queryError = null;
+        return Task.CompletedTask;
+    }
+
+    private sealed record ProductResult(
+        string Code,
+        string Name,
+        string Brand,
+        string Material,
+        decimal Length,
+        decimal Width,
+        decimal Height,
+        string? CareInstructions);
+
+    private sealed record MaterialResult(string Code, string Name, string Brand, string Material);
+}

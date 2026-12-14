@@ -1,0 +1,315 @@
+@page "/linq-sql"
+@using System.Diagnostics
+@using Microsoft.EntityFrameworkCore
+@inject IDbContextFactory<DemoDbContext> ContextFactory
+@inject QueryCommandInterceptor CommandInterceptor
+@inject Microsoft.Extensions.Logging.ILogger<LinqSql> Logger
+
+<PageTitle>Traduzione LINQ verso SQL</PageTitle>
+
+<h1>Traduzione LINQ verso SQL</h1>
+<p>
+    La stessa query include la categoria (navigazione di riferimento) e le recensioni
+    (collezione). Confronta la query singola e quella suddivisa, poi confronta il SQL
+    generato dalle app EF Core 10 ed EF Core 11.
+</p>
+
+<div class="alert alert-info">
+    Il pannello intercetta i comandi completati durante l'esecuzione: in modalità split
+    mostra anche il comando delle recensioni. I parametri restano segnaposto; la durata
+    complessiva non è una misura per singolo comando.
+</div>
+
+<section class="card mb-4">
+    <div class="card-body">
+        <h2 class="h4">Prodotto con categoria e recensioni</h2>
+        <div class="input-group mb-3">
+            <label class="input-group-text" for="product-code">Codice</label>
+            <input id="product-code" class="form-control" @bind="_productCode" />
+            <label class="input-group-text" for="query-mode">Caricamento</label>
+            <select id="query-mode" class="form-select" @bind="_queryMode">
+                <option value="Single">Query singola</option>
+                <option value="Split">Query suddivisa</option>
+            </select>
+            <button class="btn btn-primary" @onclick="LoadProductAsync" disabled="@_isLoading">
+                Esegui
+            </button>
+        </div>
+
+        @if (_products.Count > 0)
+        {
+            @foreach (var product in _products)
+            {
+                <div class="mb-3">
+                    <h3 class="h5">@product.Name (@product.ProductInfo.Code)</h3>
+                    <p class="mb-2">
+                        Categoria: @product.Category.Name · Prezzo: @product.Price.ToString("C")
+                        · Recensioni: @product.Reviews.Count
+                    </p>
+                    <ul class="mb-0">
+                        @foreach (var review in product.Reviews.OrderBy(review => review.Id))
+                        {
+                            <li>@review.Rating/5 — @review.Title</li>
+                        }
+                    </ul>
+                </div>
+            }
+        }
+
+        @if (_message is not null)
+        {
+            <p class="mb-0">@_message</p>
+        }
+
+        @if (_elapsed is not null)
+        {
+            <p class="mb-0">
+                Durata complessiva di <code>ToListAsync()</code>:
+                @_elapsed.Value.TotalMilliseconds.ToString("F1") ms.
+                Include accesso al database e materializzazione; non è il tempo del singolo comando SQL.
+            </p>
+        }
+    </div>
+</section>
+
+<section class="card mb-4">
+    <div class="card-body">
+        <h2 class="h4">Prodotto con prezzo estremo</h2>
+        <p>EF11 traduce direttamente MaxByAsync/MinByAsync per il prezzo selezionato.</p>
+        <div class="input-group mb-3">
+            <label class="input-group-text" for="extreme-mode">Selezione</label>
+            <select id="extreme-mode" class="form-select" @bind="_extremeMode">
+                <option value="Max">Prezzo massimo</option>
+                <option value="Min">Prezzo minimo</option>
+            </select>
+            <button class="btn btn-primary" @onclick="FindExtremeProductAsync" disabled="@_isLoading">
+                Esegui
+            </button>
+        </div>
+
+        @if (_extremeResult is not null)
+        {
+            <p class="mb-0">
+                @_extremeResult.Name (@_extremeResult.Code) — @_extremeResult.Price.ToString("C")
+            </p>
+        }
+        @if (_extremeMessage is not null)
+        {
+            <p class="mb-0">@_extremeMessage</p>
+        }
+    </div>
+</section>
+
+<section class="card mb-4">
+    <div class="card-body">
+        <h2 class="h4">Contains su una collezione JSON</h2>
+        <p>
+            La colonna <code>Tags</code> contiene una collezione primitiva JSON.
+            La ricerca usa il tag fisso <code>trekking</code>; alcuni prodotti hanno una collezione vuota.
+            Il literal è intenzionale: con una variabile catturata il provider attuale usa <code>OPENJSON</code>;
+            il literal consente a EF11 di tradurre automaticamente in <code>JSON_CONTAINS</code>.
+        </p>
+        <button class="btn btn-primary mb-3" @onclick="FindProductsByTagAsync" disabled="@_isLoading">
+            Esegui
+        </button>
+
+        @if (_tagResults.Count > 0)
+        {
+            <div class="table-responsive">
+                <table class="table table-sm">
+                    <thead>
+                        <tr><th>Codice</th><th>Prodotto</th><th>Tag JSON</th></tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in _tagResults)
+                        {
+                            <tr>
+                                <td>@product.Code</td>
+                                <td>@product.Name</td>
+                                <td>@string.Join(", ", product.Tags)</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        @if (_tagMessage is not null)
+        {
+            <p class="mb-0">@_tagMessage</p>
+        }
+    </div>
+</section>
+
+@if (_isLoading)
+{
+    <p role="status">Esecuzione della query...</p>
+}
+
+<GeneratedQueryPanel Commands="@_sqlCommands" Error="@_queryError" OnReset="ResetQueryPanel" />
+
+@code {
+    private string _productCode = "OUT-0018";
+    private string _queryMode = "Single";
+    private string _extremeMode = "Max";
+    private bool _isLoading;
+    private string? _queryError;
+    private string? _message;
+    private string? _extremeMessage;
+    private string? _tagMessage;
+    private TimeSpan? _elapsed;
+    private List<string> _sqlCommands = [];
+    private List<Product> _products = [];
+    private List<ProductTagResult> _tagResults = [];
+    private ProductPriceResult? _extremeResult;
+
+    private async Task LoadProductAsync()
+    {
+        var code = _productCode.Trim();
+        if (string.IsNullOrWhiteSpace(code))
+        {
+            ShowInputError("Inserisci un codice prodotto.");
+            return;
+        }
+
+        await RunQueryAsync(async () =>
+        {
+            await using var context = await ContextFactory.CreateDbContextAsync();
+            IQueryable<Product> query = context.Products
+                .AsNoTracking()
+                .Where(product => product.ProductInfo.Code == code)
+                .Include(product => product.Category)
+                .Include(product => product.Reviews)
+                .OrderBy(product => product.ProductInfo.Code);
+
+            query = _queryMode == "Split"
+                ? query.AsSplitQuery()
+                : query.AsSingleQuery();
+
+            var stopwatch = Stopwatch.StartNew();
+            _products = await ExecuteAndCaptureAsync(context, () => query.ToListAsync());
+            stopwatch.Stop();
+            _elapsed = stopwatch.Elapsed;
+            _message = _products.Count == 0 ? "Nessun prodotto trovato." : null;
+        });
+    }
+
+    private async Task FindExtremeProductAsync()
+    {
+        var findMaximum = _extremeMode == "Max";
+        await RunQueryAsync(async () =>
+        {
+            await using var context = await ContextFactory.CreateDbContextAsync();
+            var query = context.Products
+                .AsNoTracking()
+                .Select(product => new
+                {
+                    Code = product.ProductInfo.Code,
+                    product.Name,
+                    product.Price
+                });
+            var extreme = await ExecuteAndCaptureAsync(
+                context,
+                () => findMaximum
+                    ? query.MaxByAsync(product => product.Price)
+                    : query.MinByAsync(product => product.Price));
+            _extremeResult = extreme is null
+                ? null
+                : new ProductPriceResult(extreme.Code, extreme.Name, extreme.Price);
+            _extremeMessage = _extremeResult is null ? "Nessun prodotto trovato." : null;
+        });
+    }
+
+    private async Task FindProductsByTagAsync()
+    {
+        await RunQueryAsync(async () =>
+        {
+            await using var context = await ContextFactory.CreateDbContextAsync();
+            var query = context.Products
+                .AsNoTracking()
+                .Where(product => product.Tags.Contains("trekking"))
+                .OrderBy(product => product.ProductInfo.Code)
+                .Select(product => new ProductTagResult(
+                    product.ProductInfo.Code,
+                    product.Name,
+                    product.Tags));
+            _tagResults = await ExecuteAndCaptureAsync(context, () => query.ToListAsync());
+            _tagMessage = _tagResults.Count == 0 ? "Nessun prodotto trovato per questo tag." : null;
+        });
+    }
+
+    private async Task<T> ExecuteAndCaptureAsync<T>(DemoDbContext context, Func<Task<T>> execute)
+    {
+        using var capture = CommandInterceptor.BeginCapture(context);
+        try
+        {
+            return await execute();
+        }
+        finally
+        {
+            _sqlCommands = capture.Complete().ToList();
+        }
+    }
+
+    private async Task RunQueryAsync(Func<Task> query)
+    {
+        if (_isLoading)
+        {
+            return;
+        }
+
+        ClearResults();
+        _sqlCommands = [];
+        _queryError = null;
+        _isLoading = true;
+
+        try
+        {
+            await query();
+        }
+        catch (Exception exception)
+        {
+            Logger.LogError(exception, "La query della pagina LINQ verso SQL non è riuscita.");
+            _queryError = _sqlCommands.Count == 0
+                ? $"Nessun comando SQL è stato completato. {exception.Message}"
+                : $"{exception.GetType().Name}: {exception.Message}";
+        }
+        finally
+        {
+            _isLoading = false;
+        }
+    }
+
+    private void ShowInputError(string message)
+    {
+        if (_isLoading)
+        {
+            return;
+        }
+
+        ClearResults();
+        _sqlCommands = [];
+        _queryError = message;
+    }
+
+    private void ClearResults()
+    {
+        _products = [];
+        _tagResults = [];
+        _extremeResult = null;
+        _message = null;
+        _extremeMessage = null;
+        _tagMessage = null;
+        _elapsed = null;
+    }
+
+    private Task ResetQueryPanel()
+    {
+        _sqlCommands = [];
+        _queryError = null;
+        return Task.CompletedTask;
+    }
+
+    private sealed record ProductPriceResult(string Code, string Name, decimal Price);
+
+    private sealed record ProductTagResult(string Code, string Name, List<string> Tags);
+}

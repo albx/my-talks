@@ -4,6 +4,7 @@ Here you can find the list of the talks I've done, with slides and demos.
 ## 2026
 
 - [BlazorConf](./2026/BlazorConf/)
+- [.NET Conference Milano 2026](./2026/.NETConferenceMilano/)
 
 ## 2025
 

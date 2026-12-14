@@ -1,0 +1,404 @@
+{
+  "datasetVersion": 3,
+  "tagsByProductCode": {
+    "OUT-0001": [
+      "trekking",
+      "campeggio",
+      "leggero"
+    ],
+    "OUT-0002": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0003": [
+      "trekking",
+      "campeggio",
+      "impermeabile"
+    ],
+    "OUT-0004": [
+      "trekking",
+      "campeggio",
+      "leggero"
+    ],
+    "OUT-0005": [
+      "trekking",
+      "campeggio",
+      "freddo"
+    ],
+    "OUT-0006": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0007": [],
+    "OUT-0008": [
+      "trekking",
+      "campeggio",
+      "freddo"
+    ],
+    "OUT-0009": [
+      "trekking"
+    ],
+    "OUT-0010": [
+      "trekking"
+    ],
+    "OUT-0011": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0012": [],
+    "OUT-0013": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0014": [
+      "trekking",
+      "leggero"
+    ],
+    "OUT-0015": [
+      "trekking",
+      "freddo"
+    ],
+    "OUT-0016": [],
+    "OUT-0017": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0018": [
+      "trekking",
+      "leggero"
+    ],
+    "OUT-0019": [
+      "trekking"
+    ],
+    "OUT-0020": [
+      "trekking",
+      "freddo"
+    ],
+    "OUT-0021": [
+      "trekking",
+      "campeggio",
+      "cucina"
+    ],
+    "OUT-0022": [
+      "trekking",
+      "campeggio",
+      "cucina"
+    ],
+    "OUT-0023": [
+      "trekking",
+      "campeggio",
+      "cucina",
+      "freddo"
+    ],
+    "OUT-0024": [
+      "trekking",
+      "campeggio",
+      "cucina",
+      "leggero"
+    ],
+    "OUT-0025": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0026": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0027": [],
+    "OUT-0028": [
+      "trekking",
+      "sicurezza"
+    ],
+    "OUT-0029": [],
+    "OUT-0030": [
+      "trekking",
+      "sicurezza"
+    ],
+    "OUT-0031": [
+      "arrampicata"
+    ],
+    "OUT-0032": [
+      "arrampicata",
+      "leggero"
+    ],
+    "OUT-0033": [
+      "arrampicata"
+    ],
+    "OUT-0034": [
+      "campeggio"
+    ],
+    "OUT-0035": [
+      "campeggio",
+      "leggero"
+    ],
+    "OUT-0036": [],
+    "OUT-0037": [
+      "trekking",
+      "leggero"
+    ],
+    "OUT-0038": [
+      "trekking"
+    ],
+    "OUT-0039": [
+      "trekking"
+    ],
+    "OUT-0040": [
+      "trekking",
+      "leggero"
+    ],
+    "OUT-0041": [
+      "arrampicata"
+    ],
+    "OUT-0042": [
+      "arrampicata"
+    ],
+    "OUT-0043": [
+      "trekking"
+    ],
+    "OUT-0044": [],
+    "OUT-0045": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0046": [
+      "trekking",
+      "campeggio",
+      "leggero"
+    ],
+    "OUT-0047": [
+      "trekking"
+    ],
+    "OUT-0048": [
+      "trekking"
+    ],
+    "OUT-0049": [
+      "trekking",
+      "campeggio",
+      "impermeabile"
+    ],
+    "OUT-0050": [
+      "trekking",
+      "leggero"
+    ],
+    "OUT-0051": [
+      "trekking",
+      "campeggio",
+      "cucina",
+      "impermeabile"
+    ],
+    "OUT-0052": [
+      "trekking"
+    ],
+    "OUT-0053": [
+      "trekking",
+      "sicurezza"
+    ],
+    "OUT-0054": [],
+    "OUT-0055": [
+      "campeggio"
+    ],
+    "OUT-0056": [
+      "trekking"
+    ],
+    "OUT-0057": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0058": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0059": [
+      "arrampicata",
+      "impermeabile"
+    ],
+    "OUT-0060": [
+      "trekking",
+      "campeggio",
+      "leggero"
+    ],
+    "OUT-0061": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0062": [
+      "trekking",
+      "leggero"
+    ],
+    "OUT-0063": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0064": [
+      "arrampicata"
+    ],
+    "OUT-0065": [
+      "trekking",
+      "campeggio",
+      "cucina"
+    ],
+    "OUT-0066": [
+      "campeggio"
+    ],
+    "OUT-0067": [
+      "trekking"
+    ],
+    "OUT-0068": [
+      "trekking"
+    ],
+    "OUT-0069": [],
+    "OUT-0070": [
+      "trekking",
+      "sicurezza",
+      "leggero"
+    ],
+    "OUT-0071": [
+      "trekking"
+    ],
+    "OUT-0072": [
+      "trekking"
+    ],
+    "OUT-0073": [
+      "trekking"
+    ],
+    "OUT-0074": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0075": [
+      "trekking",
+      "campeggio",
+      "impermeabile"
+    ],
+    "OUT-0076": [],
+    "OUT-0077": [
+      "trekking"
+    ],
+    "OUT-0078": [
+      "trekking",
+      "sicurezza",
+      "leggero"
+    ],
+    "OUT-0079": [
+      "arrampicata",
+      "impermeabile"
+    ],
+    "OUT-0080": [
+      "trekking",
+      "campeggio",
+      "leggero"
+    ],
+    "OUT-0081": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0082": [
+      "trekking"
+    ],
+    "OUT-0083": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0084": [],
+    "OUT-0085": [
+      "trekking"
+    ],
+    "OUT-0086": [
+      "trekking",
+      "leggero"
+    ],
+    "OUT-0087": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0088": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0089": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0090": [
+      "trekking",
+      "campeggio",
+      "cucina",
+      "leggero"
+    ],
+    "OUT-0091": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0092": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0093": [
+      "trekking",
+      "campeggio",
+      "impermeabile"
+    ],
+    "OUT-0094": [],
+    "OUT-0095": [
+      "trekking"
+    ],
+    "OUT-0096": [
+      "trekking"
+    ],
+    "OUT-0097": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0098": [
+      "campeggio"
+    ],
+    "OUT-0099": [
+      "trekking",
+      "campeggio",
+      "impermeabile"
+    ],
+    "OUT-0100": [
+      "trekking",
+      "sicurezza",
+      "leggero"
+    ],
+    "OUT-0101": [
+      "campeggio"
+    ],
+    "OUT-0102": [
+      "trekking",
+      "campeggio",
+      "leggero"
+    ],
+    "OUT-0103": [
+      "trekking",
+      "campeggio"
+    ],
+    "OUT-0104": [
+      "campeggio"
+    ],
+    "OUT-0105": [
+      "trekking",
+      "impermeabile"
+    ],
+    "OUT-0106": [
+      "trekking",
+      "sicurezza"
+    ],
+    "OUT-0107": [
+      "trekking"
+    ],
+    "OUT-0108": [],
+    "OUT-0109": [
+      "trekking",
+      "campeggio",
+      "impermeabile"
+    ],
+    "OUT-0110": [
+      "trekking",
+      "campeggio",
+      "cucina",
+      "leggero"
+    ]
+  }
+}

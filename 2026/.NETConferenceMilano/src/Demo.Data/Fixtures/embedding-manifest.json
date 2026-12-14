@@ -1,0 +1,11 @@
+{
+  "datasetVersion": 3,
+  "modelName": "qwen3-embedding:4b",
+  "provider": "ollama",
+  "dimensions": 1536,
+  "categoryCount": 12,
+  "curatedProductCount": 40,
+  "productCount": 110,
+  "reviewCount": 300,
+  "queryCount": 6
+}

@@ -1,0 +1,572 @@
+@page "/search"
+@using Demo.Data
+@using Demo.Net11.Data
+@using Microsoft.Data.SqlTypes
+@using Microsoft.EntityFrameworkCore
+@inject IDbContextFactory<SearchReadDbContext> SearchContextFactory
+@inject QueryCommandInterceptor CommandInterceptor
+@inject Microsoft.Extensions.Logging.ILogger<Search> Logger
+
+<PageTitle>Ricerca full-text e vettoriale</PageTitle>
+
+<h1>Ricerca full-text e vettoriale</h1>
+<p>
+    Confronta la ricerca lessicale con la ricerca per similarità e combina i risultati
+    con Reciprocal Rank Fusion (RRF).
+</p>
+
+<div class="alert alert-info">
+    EF11 usa <code>FreeTextTable</code> e <code>VectorSearch</code> tramite un read model
+    semplice separato dal modello TPT; EF10 usa SQL parametrizzato per il full-text e
+    <code>VectorDistance</code> per la ricerca vettoriale. La ricerca vettoriale esatta
+    usa kNN; quella approssimata aggiunge <code>WithApproximate()</code> e richiede un
+    database che supporti <code>TOP (...) WITH APPROXIMATE</code>, verificato su Azure SQL
+    con indici vettoriali della versione corrente. In caso di errore, il pannello mostra
+    anche la SQL diagnostica della query. La modalità <em>Hybrid SQL</em> usa un solo
+    <code>FULL JOIN</code>; il punteggio combina rank full-text grezzo e distanza, quindi
+    non è la RRF basata sulle posizioni né mantiene necessariamente lo stesso ordinamento.
+</div>
+
+<section class="card mb-4">
+    <div class="card-body">
+        <div class="row g-3">
+            <div class="col-md-5">
+                <label class="form-label" for="prepared-query">Query preparata</label>
+                <select id="prepared-query" class="form-select" value="@_selectedQueryId"
+                        @onchange="ChangePreparedQuery" disabled="@(_fixture is null || _isLoading)">
+                    @if (_fixture is not null)
+                    {
+                        @foreach (var query in _fixture.Catalog.Queries)
+                        {
+                            <option value="@query.Id">@query.Id</option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label class="form-label" for="search-mode">Modalità</label>
+                <select id="search-mode" class="form-select" value="@_searchMode"
+                        @onchange="ChangeSearchMode" disabled="@_isLoading">
+                    <option value="FullText">Full-text</option>
+                    <option value="Vector">Vettoriale</option>
+                    <option value="Hybrid">Ibrida (RRF)</option>
+                    <option value="HybridSql">Ibrida SQL EF11 (score non RRF)</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label" for="vector-mode">Ricerca vettoriale</label>
+                <select id="vector-mode" class="form-select" value="@_vectorMode"
+                        @onchange="ChangeVectorMode" disabled="@_isLoading">
+                    <option value="Exact">Esatta (VectorSearch)</option>
+                    <option value="Approximate">Approssimata (WithApproximate)</option>
+                </select>
+            </div>
+            <div class="col-12">
+                <label class="form-label" for="search-text">Testo della query</label>
+                <input id="search-text" class="form-control" value="@_queryText" @oninput="ChangeQueryText"
+                       readonly="@(_searchMode != "FullText")" disabled="@_isLoading" />
+                <div class="form-text">
+                    Per le modalità vettoriale e ibrida viene usato l'embedding precalcolato
+                    associato alla query selezionata.
+                </div>
+            </div>
+        </div>
+
+        <button class="btn btn-primary mt-3" @onclick="SearchAsync"
+                disabled="@(_isLoading || _fixture is null)">
+            Cerca
+        </button>
+
+        @if (_message is not null)
+        {
+            <p class="mt-3 mb-0">@_message</p>
+        }
+
+        @if (_results.Count > 0)
+        {
+            <div class="table-responsive mt-3">
+                <table class="table table-sm align-middle">
+                    <thead>
+                        <tr>
+                            <th>Prodotto</th>
+                            <th>Categoria</th>
+                            <th>Rilevanza</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var result in _results)
+                        {
+                            <tr>
+                                <td>@result.Name <span class="text-body-secondary">(@result.Code)</span></td>
+                                <td>@result.CategoryName</td>
+                                <td>
+                                    @if (_searchMode == "FullText")
+                                    {
+                                        <span>Full-text rank: @result.FullTextRank</span>
+                                    }
+                                    else if (_searchMode == "Vector")
+                                    {
+                                        <span>Distanza cosine: @result.VectorDistance?.ToString("F4")</span>
+                                    }
+                                    else if (_searchMode == "HybridSql")
+                                    {
+                                        <span>Score campione (non RRF): @result.HybridScore?.ToString("F4")</span>
+                                        <small class="d-block text-body-secondary">
+                                            Rank full-text grezzo: @result.FullTextRank;
+                                            distanza cosine: @result.VectorDistance?.ToString("F4")
+                                        </small>
+                                    }
+                                    else
+                                    {
+                                        <span>RRF: @result.HybridScore?.ToString("F4")</span>
+                                        <small class="d-block text-body-secondary">
+                                            Rank full-text: @result.FullTextRank;
+                                            distanza cosine: @result.VectorDistance?.ToString("F4")
+                                        </small>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </div>
+</section>
+
+@if (_isLoading)
+{
+    <p role="status">Esecuzione della ricerca...</p>
+}
+
+<GeneratedQueryPanel Commands="@_sqlCommands" Error="@_queryError" OnReset="ResetQueryPanel" />
+
+@code {
+    private const int SearchResultCount = 5;
+    private const int SearchCandidateCount = 5;
+    private const int ReciprocalRankFusionConstant = 60;
+    private const int HybridSqlScoreOffset = 60;
+
+    private CompleteCatalogFixture? _fixture;
+    private string _selectedQueryId = string.Empty;
+    private string _queryText = string.Empty;
+    private string _searchMode = "FullText";
+    private string _vectorMode = "Exact";
+    private bool _isLoading;
+    private string? _message;
+    private string? _queryError;
+    private List<SearchHit> _results = [];
+    private List<string> _sqlCommands = [];
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            _fixture = await CatalogFixtureRepository.LoadCompleteAsync(
+                Path.Combine(AppContext.BaseDirectory, "Fixtures"));
+            SetSelectedQuery(_fixture.Catalog.Queries[0].Id);
+        }
+        catch (Exception exception)
+        {
+            Logger.LogError(exception, "Impossibile caricare le query di ricerca preparate.");
+            _queryError = $"Impossibile caricare le query di ricerca preparate. {exception.Message}";
+        }
+    }
+
+    private void ChangePreparedQuery(ChangeEventArgs args)
+    {
+        ClearSearchState();
+        SetSelectedQuery(args.Value?.ToString() ?? string.Empty);
+    }
+
+    private void ChangeSearchMode(ChangeEventArgs args)
+    {
+        ClearSearchState();
+        _searchMode = args.Value?.ToString() ?? "FullText";
+        if (_searchMode != "FullText" && _fixture is not null)
+        {
+            SetSelectedQuery(_selectedQueryId);
+        }
+    }
+
+    private void ChangeVectorMode(ChangeEventArgs args)
+    {
+        ClearSearchState();
+        _vectorMode = args.Value?.ToString() ?? "Exact";
+    }
+
+    private void ChangeQueryText(ChangeEventArgs args)
+    {
+        _queryText = args.Value?.ToString() ?? string.Empty;
+        ClearSearchState();
+    }
+
+    private void SetSelectedQuery(string queryId)
+    {
+        _selectedQueryId = queryId;
+        var query = _fixture?.Catalog.Queries.FirstOrDefault(item => item.Id == queryId);
+        if (query is not null)
+        {
+            _queryText = query.Text;
+        }
+    }
+
+    private async Task SearchAsync()
+    {
+        if (_fixture is null)
+        {
+            ShowInputError("Le query preparate non sono disponibili.");
+            return;
+        }
+
+        if ((_searchMode is "FullText" or "Hybrid" or "HybridSql")
+            && string.IsNullOrWhiteSpace(_queryText))
+        {
+            ShowInputError("Inserisci il testo da cercare.");
+            return;
+        }
+
+        var queryIndex = _fixture.Catalog.Queries.FindIndex(query => query.Id == _selectedQueryId);
+        if (queryIndex < 0)
+        {
+            ShowInputError("Seleziona una query preparata valida.");
+            return;
+        }
+
+        var queryText = _searchMode is "Hybrid" or "HybridSql"
+            ? _fixture.Catalog.Queries[queryIndex].Text
+            : _queryText.Trim();
+        var queryVector = new SqlVector<float>(_fixture.QueryEmbeddings[queryIndex].AsMemory());
+
+        await RunSearchAsync(async () =>
+        {
+            if (_searchMode == "FullText")
+            {
+                _results = await SearchFullTextAsync(queryText);
+            }
+            else if (_searchMode == "Vector")
+            {
+                _results = _vectorMode == "Approximate"
+                    ? await SearchVectorApproximateAsync(queryVector)
+                    : await SearchVectorExactAsync(queryVector);
+            }
+            else if (_searchMode == "Hybrid")
+            {
+                var fullTextResults = await SearchFullTextAsync(queryText);
+                var vectorResults = _vectorMode == "Approximate"
+                    ? await SearchVectorApproximateAsync(queryVector)
+                    : await SearchVectorExactAsync(queryVector);
+                _results = MergeResults(fullTextResults, vectorResults);
+            }
+            else if (_searchMode == "HybridSql")
+            {
+                _results = await SearchHybridSingleQueryAsync(queryText, queryVector);
+            }
+            else
+            {
+                throw new NotSupportedException($"Modalità di ricerca '{_searchMode}' non supportata.");
+            }
+
+            _message = _results.Count == 0
+                ? "Nessun prodotto trovato."
+                : $"Risultati: {_results.Count}.";
+        });
+    }
+
+    private async Task<List<SearchHit>> SearchFullTextAsync(string queryText)
+    {
+        await using var context = await SearchContextFactory.CreateDbContextAsync();
+        var matches = context.Products
+            .Join(
+                context.Products.FreeTextTable<SearchProduct, int>(
+                    queryText,
+                    topN: SearchCandidateCount),
+                product => product.Id,
+                result => result.Key,
+                (product, result) => new { Product = product, result.Rank });
+        var query = matches
+            .OrderByDescending(result => result.Rank)
+            .ThenBy(result => result.Product.Code)
+            .Select(result => new SearchHit
+            {
+                Code = result.Product.Code,
+                Name = result.Product.Name,
+                CategoryName = result.Product.Category.Name,
+                FullTextRank = result.Rank
+            })
+            .Take(SearchResultCount);
+
+        return await CaptureCommandsAsync(context, query);
+    }
+
+#pragma warning disable EF9105
+    private async Task<List<SearchHit>> SearchVectorExactAsync(SqlVector<float> queryVector)
+    {
+        await using var context = await SearchContextFactory.CreateDbContextAsync();
+        var query = context.Products
+            .VectorSearch(product => product.Embedding, queryVector, "cosine")
+            .OrderBy(result => result.Distance)
+            .Take(SearchCandidateCount)
+            .Join(
+                context.Categories,
+                result => result.Value.CategoryId,
+                category => category.Id,
+                (result, category) => new SearchHit
+                {
+                    Code = result.Value.Code,
+                    Name = result.Value.Name,
+                    CategoryName = category.Name,
+                    VectorDistance = result.Distance
+                })
+            .OrderBy(result => result.VectorDistance);
+
+        return await CaptureCommandsAsync(context, query);
+    }
+
+    private async Task<List<SearchHit>> SearchVectorApproximateAsync(SqlVector<float> queryVector)
+    {
+        await using var context = await SearchContextFactory.CreateDbContextAsync();
+        var query = context.Products
+            .VectorSearch(product => product.Embedding, queryVector, "cosine")
+            .OrderBy(result => result.Distance)
+            .Take(SearchCandidateCount)
+            .WithApproximate()
+            .Join(
+                context.Categories,
+                result => result.Value.CategoryId,
+                category => category.Id,
+                (result, category) => new SearchHit
+                {
+                    Code = result.Value.Code,
+                    Name = result.Value.Name,
+                    CategoryName = category.Name,
+                    VectorDistance = result.Distance
+                })
+            .OrderBy(result => result.VectorDistance);
+
+        return await CaptureCommandsAsync(context, query);
+    }
+#pragma warning restore EF9105
+
+#pragma warning disable EF9105
+    private async Task<List<SearchHit>> SearchHybridSingleQueryAsync(
+        string queryText,
+        SqlVector<float> queryVector)
+    {
+        await using var context = await SearchContextFactory.CreateDbContextAsync();
+        var fullTextCandidates = context.Products
+            .FreeTextTable<SearchProduct, int>(queryText, topN: SearchCandidateCount)
+            .Join(
+                context.Products,
+                result => result.Key,
+                product => product.Id,
+                (result, product) => new { Product = product, Rank = result.Rank })
+            .Join(
+                context.Categories,
+                result => result.Product.CategoryId,
+                category => category.Id,
+                (result, category) => new
+                {
+                    result.Product,
+                    CategoryName = category.Name,
+                    result.Rank
+                })
+            .Select(result => new
+            {
+                    Id = (int?)result.Product.Id,
+                result.Product.Code,
+                result.Product.Name,
+                result.CategoryName,
+                Rank = (int?)result.Rank
+            });
+        var vectorCandidates = context.Products
+            .VectorSearch(product => product.Embedding, queryVector, "cosine")
+            .OrderBy(result => result.Distance)
+            .Take(SearchCandidateCount);
+        if (_vectorMode == "Approximate")
+        {
+            vectorCandidates = vectorCandidates.WithApproximate();
+        }
+
+        var vectorCandidatesWithCategory = vectorCandidates.Join(
+            context.Categories,
+            result => result.Value.CategoryId,
+            category => category.Id,
+            (result, category) => new
+            {
+                Id = (int?)result.Value.Id,
+                result.Value.Code,
+                result.Value.Name,
+                CategoryName = category.Name,
+                Distance = (double?)result.Distance
+            });
+        var candidates = fullTextCandidates.FullJoin(
+            vectorCandidatesWithCategory,
+            fullText => fullText.Id,
+            vector => vector.Id,
+            (fullText, vector) => new
+            {
+                Code = fullText == null ? vector!.Code : fullText.Code,
+                Name = fullText == null ? vector!.Name : fullText.Name,
+                CategoryName = fullText != null ? fullText.CategoryName : vector!.CategoryName,
+                FullTextRank = fullText == null ? null : fullText.Rank,
+                VectorDistance = vector == null ? null : vector.Distance
+            });
+        var query = candidates
+            .Select(candidate => new SearchHit
+            {
+                Code = candidate.Code,
+                Name = candidate.Name,
+                CategoryName = candidate.CategoryName,
+                FullTextRank = candidate.FullTextRank,
+                VectorDistance = candidate.VectorDistance,
+                HybridScore = (candidate.FullTextRank == null
+                        ? 0d
+                        : 1d / (HybridSqlScoreOffset + (candidate.FullTextRank ?? 0)))
+                    + (candidate.VectorDistance == null
+                        ? 0d
+                        : 1d / (HybridSqlScoreOffset + (candidate.VectorDistance ?? 0d)))
+            })
+            .OrderByDescending(result => result.HybridScore)
+            .Take(SearchResultCount);
+
+        return await CaptureCommandsAsync(context, query);
+    }
+#pragma warning restore EF9105
+
+    private async Task<List<SearchHit>> CaptureCommandsAsync(
+        DbContext context,
+        IQueryable<SearchHit> query)
+    {
+        var commandPreview = query.ToQueryString();
+        using var capture = CommandInterceptor.BeginCapture(context);
+        try
+        {
+            return await query.ToListAsync();
+        }
+        finally
+        {
+            var commands = capture.Complete();
+            _sqlCommands.AddRange(commands.Count == 0 ? [commandPreview] : commands);
+        }
+    }
+
+    private async Task RunSearchAsync(Func<Task> search)
+    {
+        if (_isLoading)
+        {
+            return;
+        }
+
+        _results = [];
+        _sqlCommands = [];
+        _queryError = null;
+        _message = null;
+        _isLoading = true;
+
+        try
+        {
+            await search();
+        }
+        catch (Exception exception)
+        {
+            Logger.LogError(exception, "La ricerca non è riuscita.");
+            _queryError = _sqlCommands.Count == 0
+                ? $"Nessun comando SQL è stato completato. {exception.Message}"
+                : $"{exception.GetType().Name}: {exception.Message}";
+        }
+        finally
+        {
+            _isLoading = false;
+        }
+    }
+
+    private void ShowInputError(string message)
+    {
+        if (_isLoading)
+        {
+            return;
+        }
+
+        _results = [];
+        _sqlCommands = [];
+        _message = null;
+        _queryError = message;
+    }
+
+    private void ClearSearchState()
+    {
+        _results = [];
+        _sqlCommands = [];
+        _message = null;
+        _queryError = null;
+    }
+
+    private static List<SearchHit> MergeResults(
+        IReadOnlyList<SearchHit> fullTextResults,
+        IReadOnlyList<SearchHit> vectorResults)
+    {
+        var fullTextRanks = fullTextResults
+            .Select((result, index) => new { Result = result, Position = index + 1 })
+            .ToDictionary(item => item.Result.Code, StringComparer.Ordinal);
+        var vectorRanks = vectorResults
+            .Select((result, index) => new { Result = result, Position = index + 1 })
+            .ToDictionary(item => item.Result.Code, StringComparer.Ordinal);
+
+        return fullTextRanks.Keys
+            .Union(vectorRanks.Keys, StringComparer.Ordinal)
+            .Select(code =>
+            {
+                fullTextRanks.TryGetValue(code, out var fullText);
+                vectorRanks.TryGetValue(code, out var vector);
+                var score = (fullText is null
+                        ? 0
+                        : 1d / (ReciprocalRankFusionConstant + fullText.Position))
+                    + (vector is null
+                        ? 0
+                        : 1d / (ReciprocalRankFusionConstant + vector.Position));
+
+                return new SearchHit
+                {
+                    Code = fullText?.Result.Code ?? vector!.Result.Code,
+                    Name = fullText?.Result.Name ?? vector!.Result.Name,
+                    CategoryName = fullText?.Result.CategoryName ?? vector!.Result.CategoryName,
+                    FullTextRank = fullText?.Result.FullTextRank,
+                    VectorDistance = vector?.Result.VectorDistance,
+                    HybridScore = score,
+                    FullTextPosition = fullText?.Position,
+                    VectorPosition = vector?.Position
+                };
+            })
+            .OrderByDescending(result => result.HybridScore)
+            .ThenBy(result => result.Code, StringComparer.Ordinal)
+            .Take(SearchResultCount)
+            .ToList();
+    }
+
+    private Task ResetQueryPanel()
+    {
+        _sqlCommands = [];
+        _queryError = null;
+        return Task.CompletedTask;
+    }
+
+    public sealed class SearchHit
+    {
+        public string Code { get; set; } = string.Empty;
+
+        public string Name { get; set; } = string.Empty;
+
+        public string CategoryName { get; set; } = string.Empty;
+
+        public int? FullTextRank { get; set; }
+
+        public double? VectorDistance { get; set; }
+
+        public double? HybridScore { get; set; }
+
+        public int? FullTextPosition { get; set; }
+
+        public int? VectorPosition { get; set; }
+    }
+}

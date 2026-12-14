@@ -1,0 +1,5043 @@
+{
+  "version": 3,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Tende e ripari"
+    },
+    {
+      "id": 2,
+      "name": "Sacchi a pelo"
+    },
+    {
+      "id": 3,
+      "name": "Zaini"
+    },
+    {
+      "id": 4,
+      "name": "Calzature"
+    },
+    {
+      "id": 5,
+      "name": "Abbigliamento tecnico"
+    },
+    {
+      "id": 6,
+      "name": "Cottura e idratazione"
+    },
+    {
+      "id": 7,
+      "name": "Illuminazione"
+    },
+    {
+      "id": 8,
+      "name": "Navigazione e sicurezza"
+    },
+    {
+      "id": 9,
+      "name": "Arrampicata"
+    },
+    {
+      "id": 10,
+      "name": "Accessori da campeggio"
+    },
+    {
+      "id": 11,
+      "name": "Attrezzatura trekking"
+    },
+    {
+      "id": 12,
+      "name": "Guide digitali"
+    }
+  ],
+  "products": [
+    {
+      "code": "OUT-0001",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda Aliseo 2P",
+      "description": "Tenda da trekking ultraleggera per due persone, stabile con vento e rapida da montare dopo una giornata sul sentiero.",
+      "priceCents": 42900,
+      "brand": "Nordvia",
+      "weightGrams": 253,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 8.4,
+          "widthCentimeters": 6.2,
+          "heightCentimeters": 2.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 17,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0002",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda Bivacco Alta Quota",
+      "description": "Riparo compatto quattro stagioni con falda estesa e struttura resistente per bivacchi esposti in montagna.",
+      "priceCents": 58900,
+      "brand": "Alpina",
+      "weightGrams": 326,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 8.7,
+          "widthCentimeters": 6.4,
+          "heightCentimeters": 2.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 34,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0003",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda Bosco 3P",
+      "description": "Tenda spaziosa per tre escursionisti, con doppio ingresso e abside asciutta per gli zaini durante la pioggia.",
+      "priceCents": 51900,
+      "brand": "Sentiero Vivo",
+      "weightGrams": 399,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 9.1,
+          "widthCentimeters": 6.6,
+          "heightCentimeters": 2.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 51,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0004",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tarp Vela",
+      "description": "Telo tarp versatile e leggero da usare come riparo minimalista durante trekking estivi e campeggio itinerante.",
+      "priceCents": 15900,
+      "brand": "Nordvia",
+      "weightGrams": 472,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 9.5,
+          "widthCentimeters": 6.8,
+          "heightCentimeters": 2.4
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 68,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0005",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo Boreale -8",
+      "description": "Sacco a pelo invernale con imbottitura sintetica, comfort sottozero e cappuccio regolabile per notti fredde in quota.",
+      "priceCents": 27900,
+      "brand": "Alpina",
+      "weightGrams": 545,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 9.8,
+          "widthCentimeters": 7.0,
+          "heightCentimeters": 2.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 85,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0006",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo Brezza 5",
+      "description": "Sacco a pelo tre stagioni con ingombro ridotto, adatto a trekking primaverili e rifugi non riscaldati.",
+      "priceCents": 18900,
+      "brand": "Sentiero Vivo",
+      "weightGrams": 618,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 10.2,
+          "widthCentimeters": 7.1,
+          "heightCentimeters": 2.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 102,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0007",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo Piuma 0",
+      "description": "Modello leggero con imbottitura in piuma certificata, pensato per ridurre peso e volume nello zaino.",
+      "priceCents": 34900,
+      "brand": "Nordvia",
+      "weightGrams": 691,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 10.6,
+          "widthCentimeters": 7.3,
+          "heightCentimeters": 2.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 119,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0008",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Lenzuolo termico Trek",
+      "description": "Liner traspirante che aggiunge calore al sacco a pelo e protegge il rivestimento durante i viaggi.",
+      "priceCents": 4900,
+      "brand": "Passo Lungo",
+      "weightGrams": 764,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 11.0,
+          "widthCentimeters": 7.5,
+          "heightCentimeters": 2.9
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 15,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0009",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino Traversata 38",
+      "description": "Zaino da trekking da 38 litri con schienale ventilato, cintura stabile e accesso rapido alla borraccia.",
+      "priceCents": 19900,
+      "brand": "Passo Lungo",
+      "weightGrams": 837,
+      "specifications": {
+        "material": "nylon riciclato",
+        "dimensions": {
+          "lengthCentimeters": 11.3,
+          "widthCentimeters": 7.7,
+          "heightCentimeters": 3.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 32,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0010",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino Alta Via 55",
+      "description": "Zaino da escursione multi-giorno con telaio regolabile, coprizaino integrato e carico bilanciato.",
+      "priceCents": 26900,
+      "brand": "Alpina",
+      "weightGrams": 910,
+      "specifications": {
+        "material": "nylon riciclato",
+        "dimensions": {
+          "lengthCentimeters": 11.7,
+          "widthCentimeters": 7.9,
+          "heightCentimeters": 3.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 49,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0011",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino Giornaliero 22",
+      "description": "Zaino compatto per gite giornaliere con tasca per sacca idrica e copertura antipioggia rimovibile.",
+      "priceCents": 8900,
+      "brand": "Sentiero Vivo",
+      "weightGrams": 983,
+      "specifications": {
+        "material": "nylon riciclato",
+        "dimensions": {
+          "lengthCentimeters": 12.1,
+          "widthCentimeters": 8.1,
+          "heightCentimeters": 3.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 66,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0012",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino Portabimbo Sentiero",
+      "description": "Zaino portabimbo con seduta regolabile, supporto stabile e capiente tasca per gli oggetti essenziali.",
+      "priceCents": 32900,
+      "brand": "Nordvia",
+      "weightGrams": 1056,
+      "specifications": {
+        "material": "nylon riciclato",
+        "dimensions": {
+          "lengthCentimeters": 12.4,
+          "widthCentimeters": 8.3,
+          "heightCentimeters": 3.3
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 83,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0013",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone Roccia Mid GTX",
+      "description": "Scarpone impermeabile da trekking con suola aderente su pietra bagnata e supporto per traversate con zaino.",
+      "priceCents": 21900,
+      "brand": "Pietra Alta",
+      "weightGrams": 1129,
+      "specifications": {
+        "material": "pelle scamosciata",
+        "dimensions": {
+          "lengthCentimeters": 12.8,
+          "widthCentimeters": 8.5,
+          "heightCentimeters": 3.4
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 100,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0014",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpa Leggera Dolomia",
+      "description": "Scarpa bassa e traspirante per sentieri asciutti, con grip affidabile e tomaia resistente all'abrasione.",
+      "priceCents": 14900,
+      "brand": "Pietra Alta",
+      "weightGrams": 1202,
+      "specifications": {
+        "material": "pelle scamosciata",
+        "dimensions": {
+          "lengthCentimeters": 13.2,
+          "widthCentimeters": 8.7,
+          "heightCentimeters": 3.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 117,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0015",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone Invernale Ghiaccio",
+      "description": "Calzatura isolata per neve e freddo, compatibile con ramponcini e adatta a itinerari invernali.",
+      "priceCents": 25900,
+      "brand": "Alpina",
+      "weightGrams": 1275,
+      "specifications": {
+        "material": "pelle scamosciata",
+        "dimensions": {
+          "lengthCentimeters": 13.6,
+          "widthCentimeters": 8.8,
+          "heightCentimeters": 3.6
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 13,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0016",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Sandalo Guado",
+      "description": "Sandalo da viaggio con suola robusta e asciugatura rapida per attraversamenti e campeggi estivi.",
+      "priceCents": 7900,
+      "brand": "Passo Lungo",
+      "weightGrams": 1348,
+      "specifications": {
+        "material": "pelle scamosciata",
+        "dimensions": {
+          "lengthCentimeters": 13.9,
+          "widthCentimeters": 9.0,
+          "heightCentimeters": 3.8
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 30,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0017",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Giacca Pioggia Frontale",
+      "description": "Guscio impermeabile e traspirante con cappuccio regolabile, pensato per escursioni prolungate sotto la pioggia.",
+      "priceCents": 18900,
+      "brand": "Nordvia",
+      "weightGrams": 1421,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 14.3,
+          "widthCentimeters": 9.2,
+          "heightCentimeters": 3.9
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 47,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0018",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Piumino Sosta Calda",
+      "description": "Strato isolante leggero da indossare durante le pause in quota e comprimere nello zaino.",
+      "priceCents": 22900,
+      "brand": "Alpina",
+      "weightGrams": 1494,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 14.7,
+          "widthCentimeters": 9.4,
+          "heightCentimeters": 4.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 64,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0019",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Pantalone Trekking Flessibile",
+      "description": "Pantalone elasticizzato ad asciugatura rapida con ginocchia rinforzate per percorsi lunghi e rocciosi.",
+      "priceCents": 11900,
+      "brand": "Sentiero Vivo",
+      "weightGrams": 1567,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 15.0,
+          "widthCentimeters": 9.6,
+          "heightCentimeters": 4.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 81,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0020",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Maglia Merino Strato Base",
+      "description": "Maglia termica in lana merino che gestisce l'umidità e limita gli odori durante più giorni di cammino.",
+      "priceCents": 8900,
+      "brand": "Passo Lungo",
+      "weightGrams": 1640,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 15.4,
+          "widthCentimeters": 9.8,
+          "heightCentimeters": 4.2
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 98,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0021",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Filtro Acqua Sorgente",
+      "description": "Filtro compatto per rendere potabile l'acqua di torrenti e sorgenti durante trekking lontani dai rifornimenti.",
+      "priceCents": 6900,
+      "brand": "Acqua Chiara",
+      "weightGrams": 1713,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 15.8,
+          "widthCentimeters": 10.0,
+          "heightCentimeters": 4.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 115,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0022",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Fornello Vento Calmo",
+      "description": "Fornello da campeggio stabile e compatto con regolazione fine della fiamma anche con brezza moderata.",
+      "priceCents": 5900,
+      "brand": "Campo Aperto",
+      "weightGrams": 1786,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 16.1,
+          "widthCentimeters": 10.2,
+          "heightCentimeters": 4.4
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 11,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0023",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Borraccia Termica 750",
+      "description": "Borraccia in acciaio isolata per mantenere l'acqua fresca durante le escursioni estive.",
+      "priceCents": 3900,
+      "brand": "Acqua Chiara",
+      "weightGrams": 1859,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 16.5,
+          "widthCentimeters": 10.4,
+          "heightCentimeters": 4.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 28,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0024",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Pentola Leggera Duo",
+      "description": "Set da cottura annidabile per due persone, con manici pieghevoli e coperchio utilizzabile come piatto.",
+      "priceCents": 4900,
+      "brand": "Campo Aperto",
+      "weightGrams": 1932,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 16.9,
+          "widthCentimeters": 10.6,
+          "heightCentimeters": 4.6
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 45,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0025",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Lanterna Campo Diffusa",
+      "description": "Lanterna ricaricabile con luce diffusa e modalità bassa per illuminare la tenda senza abbagliare.",
+      "priceCents": 6900,
+      "brand": "Lumen Selvaggio",
+      "weightGrams": 2005,
+      "specifications": {
+        "material": "alluminio e policarbonato",
+        "dimensions": {
+          "lengthCentimeters": 17.2,
+          "widthCentimeters": 10.8,
+          "heightCentimeters": 4.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 62,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0026",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Frontale Alba 500",
+      "description": "Lampada frontale da 500 lumen con fascio regolabile, blocco tasti e autonomia per partenze prima dell'alba.",
+      "priceCents": 5900,
+      "brand": "Lumen Selvaggio",
+      "weightGrams": 2078,
+      "specifications": {
+        "material": "alluminio e policarbonato",
+        "dimensions": {
+          "lengthCentimeters": 17.6,
+          "widthCentimeters": 10.9,
+          "heightCentimeters": 4.9
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 79,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0027",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Luce Segnapasso Rossa",
+      "description": "Luce rossa a basso consumo per consultare la mappa e muoversi al campo preservando la visione notturna.",
+      "priceCents": 2900,
+      "brand": "Campo Aperto",
+      "weightGrams": 2151,
+      "specifications": {
+        "material": "alluminio e policarbonato",
+        "dimensions": {
+          "lengthCentimeters": 18.0,
+          "widthCentimeters": 11.1,
+          "heightCentimeters": 5.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 96,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0028",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Bussola Carta Nord",
+      "description": "Bussola da orientamento con base trasparente, scala millimetrata e ghiera leggibile con i guanti.",
+      "priceCents": 2900,
+      "brand": "Orizzonte",
+      "weightGrams": 2224,
+      "specifications": {
+        "material": "polimero rinforzato",
+        "dimensions": {
+          "lengthCentimeters": 18.4,
+          "widthCentimeters": 11.3,
+          "heightCentimeters": 5.1
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 113,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0029",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Kit Primo Soccorso Via",
+      "description": "Kit compatto di primo soccorso con medicazioni essenziali per escursioni e trekking di più giorni.",
+      "priceCents": 3900,
+      "brand": "Orizzonte",
+      "weightGrams": 2297,
+      "specifications": {
+        "material": "polimero rinforzato",
+        "dimensions": {
+          "lengthCentimeters": 18.7,
+          "widthCentimeters": 11.5,
+          "heightCentimeters": 5.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 9,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0030",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Beacon Emergenza Alpine",
+      "description": "Beacon personale con segnalazione luminosa e acustica per emergenze in aree remote.",
+      "priceCents": 11900,
+      "brand": "Alpina",
+      "weightGrams": 2370,
+      "specifications": {
+        "material": "polimero rinforzato",
+        "dimensions": {
+          "lengthCentimeters": 19.1,
+          "widthCentimeters": 11.7,
+          "heightCentimeters": 5.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 26,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0031",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Imbrago Falesia Regolabile",
+      "description": "Imbrago regolabile con quattro porta-materiali per arrampicata sportiva e vie multipitch.",
+      "priceCents": 7900,
+      "brand": "Verticale",
+      "weightGrams": 2443,
+      "specifications": {
+        "material": "lega leggera",
+        "dimensions": {
+          "lengthCentimeters": 19.5,
+          "widthCentimeters": 11.9,
+          "heightCentimeters": 5.4
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 43,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0032",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Casco Roccia Ventilato",
+      "description": "Casco leggero con regolazione rapida e ampia ventilazione per arrampicata e alpinismo estivo.",
+      "priceCents": 6900,
+      "brand": "Verticale",
+      "weightGrams": 2516,
+      "specifications": {
+        "material": "lega leggera",
+        "dimensions": {
+          "lengthCentimeters": 19.8,
+          "widthCentimeters": 12.1,
+          "heightCentimeters": 5.5
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 60,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0033",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Set Rinvii Granito",
+      "description": "Set di rinvii robusti con moschettoni ergonomici per falesia e vie di montagna.",
+      "priceCents": 10900,
+      "brand": "Pietra Alta",
+      "weightGrams": 2589,
+      "specifications": {
+        "material": "lega leggera",
+        "dimensions": {
+          "lengthCentimeters": 20.2,
+          "widthCentimeters": 12.3,
+          "heightCentimeters": 5.6
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 77,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0034",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Materassino Notte Serena",
+      "description": "Materassino isolante con valvola rapida per dormire comodi su terreno irregolare in campeggio.",
+      "priceCents": 9900,
+      "brand": "Campo Aperto",
+      "weightGrams": 2662,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 20.6,
+          "widthCentimeters": 12.5,
+          "heightCentimeters": 5.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 94,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0035",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Amaca Bosco Alto",
+      "description": "Amaca leggera con cinghie larghe per soste e campeggio rispettoso degli alberi.",
+      "priceCents": 5900,
+      "brand": "Sentiero Vivo",
+      "weightGrams": 2735,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 20.9,
+          "widthCentimeters": 12.7,
+          "heightCentimeters": 5.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 111,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0036",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Tavolo Pieghevole Campo",
+      "description": "Tavolo da campeggio pieghevole con piano stabile e struttura facile da trasportare in auto.",
+      "priceCents": 8900,
+      "brand": "Campo Aperto",
+      "weightGrams": 2808,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 21.3,
+          "widthCentimeters": 12.8,
+          "heightCentimeters": 6.0
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": true,
+      "inventoryQuantity": 7,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0037",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Bastoncini Salita Fluida",
+      "description": "Bastoncini telescopici in alluminio con lacci regolabili per alleggerire le ginocchia in discesa.",
+      "priceCents": 6900,
+      "brand": "Passo Lungo",
+      "weightGrams": 2881,
+      "specifications": {
+        "material": "alluminio",
+        "dimensions": {
+          "lengthCentimeters": 21.7,
+          "widthCentimeters": 13.0,
+          "heightCentimeters": 6.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 24,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0038",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Ghette Neve Alta",
+      "description": "Ghette impermeabili con chiusura frontale e cinturino sostituibile per neve e fango.",
+      "priceCents": 4900,
+      "brand": "Alpina",
+      "weightGrams": 2954,
+      "specifications": {
+        "material": "alluminio",
+        "dimensions": {
+          "lengthCentimeters": 22.1,
+          "widthCentimeters": 13.2,
+          "heightCentimeters": 6.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": 41,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0039",
+      "categoryId": 12,
+      "type": "digital",
+      "name": "Guida digitale Dolomiti in tre giorni",
+      "description": "Itinerario digitale con tappe, dislivelli, punti acqua e alternative meteo per un trekking di tre giorni nelle Dolomiti.",
+      "priceCents": 1290,
+      "brand": "Orizzonte",
+      "weightGrams": null,
+      "specifications": {
+        "material": "contenuto digitale",
+        "dimensions": {
+          "lengthCentimeters": 0.0,
+          "widthCentimeters": 0.0,
+          "heightCentimeters": 0.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": null,
+      "downloadFormat": "EPUB",
+      "fileSizeBytes": 958841
+    },
+    {
+      "code": "OUT-0040",
+      "categoryId": 12,
+      "type": "digital",
+      "name": "Guida digitale Campeggio leggero",
+      "description": "Manuale digitale pratico per pianificare un campeggio leggero, scegliere il riparo e gestire acqua e cottura.",
+      "priceCents": 990,
+      "brand": "Sentiero Vivo",
+      "weightGrams": null,
+      "specifications": {
+        "material": "contenuto digitale",
+        "dimensions": {
+          "lengthCentimeters": 0.0,
+          "widthCentimeters": 0.0,
+          "heightCentimeters": 0.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": true,
+      "inventoryQuantity": null,
+      "downloadFormat": "PDF",
+      "fileSizeBytes": 966760
+    },
+    {
+      "code": "OUT-0041",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Attrezzatura climbing facile da regolare anche con i guanti 0041",
+      "description": "Attrezzatura climbing facile da regolare anche con i guanti, indicato per notte all'aperto lontano dai rifugi. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 38579,
+      "brand": "Campo Aperto",
+      "weightGrams": 3173,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 23.2,
+          "widthCentimeters": 13.8,
+          "heightCentimeters": 6.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 92,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0042",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Attrezzatura climbing adatto a trekking in alta quota 0042",
+      "description": "Attrezzatura climbing adatto a trekking in alta quota, indicato per salite prima dell'alba e rientri serali. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 46498,
+      "brand": "Nordvia",
+      "weightGrams": 3246,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 23.5,
+          "widthCentimeters": 14.0,
+          "heightCentimeters": 6.6
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 109,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0043",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino resistente per sentieri rocciosi 0043",
+      "description": "Zaino resistente per sentieri rocciosi, indicato per weekend in tenda con meteo variabile. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 6417,
+      "brand": "Campo Aperto",
+      "weightGrams": 3319,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 23.9,
+          "widthCentimeters": 14.2,
+          "heightCentimeters": 6.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 5,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0044",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Kit outdoor con materiali ad asciugatura rapida 0044",
+      "description": "Kit outdoor con materiali ad asciugatura rapida, indicato per percorsi umidi tra boschi e torrenti. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 14336,
+      "brand": "Nordvia",
+      "weightGrams": 3392,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 24.3,
+          "widthCentimeters": 14.4,
+          "heightCentimeters": 6.8
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 22,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0045",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone pratico per bivacchi e rifugi 0045",
+      "description": "Scarpone pratico per bivacchi e rifugi, indicato per itinerari con dislivello e fondo misto. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 22255,
+      "brand": "Campo Aperto",
+      "weightGrams": 3465,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 24.6,
+          "widthCentimeters": 14.6,
+          "heightCentimeters": 7.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 39,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0046",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda compatto per campeggio itinerante 0046",
+      "description": "Tenda compatto per campeggio itinerante, indicato per escursioni giornaliere con zaino leggero. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 30174,
+      "brand": "Nordvia",
+      "weightGrams": 3538,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 25.0,
+          "widthCentimeters": 14.7,
+          "heightCentimeters": 7.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 56,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0047",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Attrezzo trekking stabile su terreno irregolare 0047",
+      "description": "Attrezzo trekking stabile su terreno irregolare, indicato per viaggi in campeggio e soste in quota. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 38093,
+      "brand": "Campo Aperto",
+      "weightGrams": 3611,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 25.4,
+          "widthCentimeters": 14.9,
+          "heightCentimeters": 7.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 73,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0048",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Attrezzo trekking pensato per percorsi boschivi 0048",
+      "description": "Attrezzo trekking pensato per percorsi boschivi, indicato per cammini alpini e traversate. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 46012,
+      "brand": "Nordvia",
+      "weightGrams": 3684,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 25.8,
+          "widthCentimeters": 15.1,
+          "heightCentimeters": 7.3
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 90,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0049",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda confortevole nelle uscite sotto la pioggia 0049",
+      "description": "Tenda confortevole nelle uscite sotto la pioggia, indicato per notte all'aperto lontano dai rifugi. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 5931,
+      "brand": "Campo Aperto",
+      "weightGrams": 3757,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 26.1,
+          "widthCentimeters": 15.3,
+          "heightCentimeters": 7.4
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 107,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0050",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone leggero per escursioni di più giorni 0050",
+      "description": "Scarpone leggero per escursioni di più giorni, indicato per salite prima dell'alba e rientri serali. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 13850,
+      "brand": "Nordvia",
+      "weightGrams": 3830,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 26.5,
+          "widthCentimeters": 15.5,
+          "heightCentimeters": 7.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 3,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0051",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Kit outdoor facile da regolare anche con i guanti 0051",
+      "description": "Kit outdoor facile da regolare anche con i guanti, indicato per weekend in tenda con meteo variabile. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 21769,
+      "brand": "Campo Aperto",
+      "weightGrams": 3903,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 26.9,
+          "widthCentimeters": 15.7,
+          "heightCentimeters": 7.6
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 20,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0052",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino adatto a trekking in alta quota 0052",
+      "description": "Zaino adatto a trekking in alta quota, indicato per percorsi umidi tra boschi e torrenti. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 29688,
+      "brand": "Nordvia",
+      "weightGrams": 3976,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 27.2,
+          "widthCentimeters": 15.9,
+          "heightCentimeters": 7.7
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 37,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0053",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Kit sicurezza resistente per sentieri rocciosi 0053",
+      "description": "Kit sicurezza resistente per sentieri rocciosi, indicato per itinerari con dislivello e fondo misto. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 37607,
+      "brand": "Campo Aperto",
+      "weightGrams": 4049,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 27.6,
+          "widthCentimeters": 16.1,
+          "heightCentimeters": 7.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 54,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0054",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Lampada con materiali ad asciugatura rapida 0054",
+      "description": "Lampada con materiali ad asciugatura rapida, indicato per escursioni giornaliere con zaino leggero. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 45526,
+      "brand": "Nordvia",
+      "weightGrams": 4122,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 28.0,
+          "widthCentimeters": 16.3,
+          "heightCentimeters": 7.9
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 71,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0055",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Accessorio campeggio pratico per bivacchi e rifugi 0055",
+      "description": "Accessorio campeggio pratico per bivacchi e rifugi, indicato per viaggi in campeggio e soste in quota. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 5445,
+      "brand": "Campo Aperto",
+      "weightGrams": 4195,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 28.4,
+          "widthCentimeters": 16.4,
+          "heightCentimeters": 8.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 88,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0056",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Giacca compatto per campeggio itinerante 0056",
+      "description": "Giacca compatto per campeggio itinerante, indicato per cammini alpini e traversate. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 13364,
+      "brand": "Nordvia",
+      "weightGrams": 4268,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 28.7,
+          "widthCentimeters": 16.6,
+          "heightCentimeters": 8.2
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 105,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0057",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino stabile su terreno irregolare 0057",
+      "description": "Zaino stabile su terreno irregolare, indicato per notte all'aperto lontano dai rifugi. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 21283,
+      "brand": "Campo Aperto",
+      "weightGrams": 4341,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 29.1,
+          "widthCentimeters": 16.8,
+          "heightCentimeters": 8.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 1,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0058",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo pensato per percorsi boschivi 0058",
+      "description": "Sacco a pelo pensato per percorsi boschivi, indicato per salite prima dell'alba e rientri serali. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 29202,
+      "brand": "Nordvia",
+      "weightGrams": 4414,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 29.5,
+          "widthCentimeters": 17.0,
+          "heightCentimeters": 8.4
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 18,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0059",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Attrezzatura climbing confortevole nelle uscite sotto la pioggia 0059",
+      "description": "Attrezzatura climbing confortevole nelle uscite sotto la pioggia, indicato per weekend in tenda con meteo variabile. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 37121,
+      "brand": "Campo Aperto",
+      "weightGrams": 4487,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 29.8,
+          "widthCentimeters": 17.2,
+          "heightCentimeters": 8.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 35,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0060",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo leggero per escursioni di più giorni 0060",
+      "description": "Sacco a pelo leggero per escursioni di più giorni, indicato per percorsi umidi tra boschi e torrenti. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 45040,
+      "brand": "Nordvia",
+      "weightGrams": 4560,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 30.2,
+          "widthCentimeters": 17.4,
+          "heightCentimeters": 8.6
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 52,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0061",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda facile da regolare anche con i guanti 0061",
+      "description": "Tenda facile da regolare anche con i guanti, indicato per itinerari con dislivello e fondo misto. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 4959,
+      "brand": "Campo Aperto",
+      "weightGrams": 4633,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 30.6,
+          "widthCentimeters": 17.6,
+          "heightCentimeters": 8.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 69,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0062",
+      "categoryId": 12,
+      "type": "digital",
+      "name": "Guida adatto a trekking in alta quota 0062",
+      "description": "Guida adatto a trekking in alta quota, indicato per escursioni giornaliere con zaino leggero. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 12878,
+      "brand": "Nordvia",
+      "weightGrams": null,
+      "specifications": {
+        "material": "contenuto digitale",
+        "dimensions": {
+          "lengthCentimeters": 0.0,
+          "widthCentimeters": 0.0,
+          "heightCentimeters": 0.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": null,
+      "downloadFormat": "PDF",
+      "fileSizeBytes": 1140978
+    },
+    {
+      "code": "OUT-0063",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Attrezzo trekking resistente per sentieri rocciosi 0063",
+      "description": "Attrezzo trekking resistente per sentieri rocciosi, indicato per viaggi in campeggio e soste in quota. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 20797,
+      "brand": "Campo Aperto",
+      "weightGrams": 4779,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 31.3,
+          "widthCentimeters": 18.0,
+          "heightCentimeters": 8.9
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 103,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0064",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Attrezzatura climbing con materiali ad asciugatura rapida 0064",
+      "description": "Attrezzatura climbing con materiali ad asciugatura rapida, indicato per cammini alpini e traversate. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 28716,
+      "brand": "Nordvia",
+      "weightGrams": 4852,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 31.7,
+          "widthCentimeters": 18.2,
+          "heightCentimeters": 9.0
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 120,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0065",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Kit outdoor pratico per bivacchi e rifugi 0065",
+      "description": "Kit outdoor pratico per bivacchi e rifugi, indicato per notte all'aperto lontano dai rifugi. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 36635,
+      "brand": "Campo Aperto",
+      "weightGrams": 4925,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 32.0,
+          "widthCentimeters": 18.4,
+          "heightCentimeters": 9.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 16,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0066",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Accessorio campeggio compatto per campeggio itinerante 0066",
+      "description": "Accessorio campeggio compatto per campeggio itinerante, indicato per salite prima dell'alba e rientri serali. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 44554,
+      "brand": "Nordvia",
+      "weightGrams": 198,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 32.4,
+          "widthCentimeters": 18.5,
+          "heightCentimeters": 9.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 33,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0067",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone stabile su terreno irregolare 0067",
+      "description": "Scarpone stabile su terreno irregolare, indicato per weekend in tenda con meteo variabile. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 4473,
+      "brand": "Campo Aperto",
+      "weightGrams": 271,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 32.8,
+          "widthCentimeters": 18.7,
+          "heightCentimeters": 9.4
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 50,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0068",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Attrezzo trekking pensato per percorsi boschivi 0068",
+      "description": "Attrezzo trekking pensato per percorsi boschivi, indicato per percorsi umidi tra boschi e torrenti. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 12392,
+      "brand": "Nordvia",
+      "weightGrams": 344,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 33.2,
+          "widthCentimeters": 18.9,
+          "heightCentimeters": 9.5
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 67,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0069",
+      "categoryId": 12,
+      "type": "digital",
+      "name": "Guida confortevole nelle uscite sotto la pioggia 0069",
+      "description": "Guida confortevole nelle uscite sotto la pioggia, indicato per itinerari con dislivello e fondo misto. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 20311,
+      "brand": "Campo Aperto",
+      "weightGrams": null,
+      "specifications": {
+        "material": "contenuto digitale",
+        "dimensions": {
+          "lengthCentimeters": 0.0,
+          "widthCentimeters": 0.0,
+          "heightCentimeters": 0.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": null,
+      "downloadFormat": "EPUB",
+      "fileSizeBytes": 1196411
+    },
+    {
+      "code": "OUT-0070",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Kit sicurezza leggero per escursioni di più giorni 0070",
+      "description": "Kit sicurezza leggero per escursioni di più giorni, indicato per escursioni giornaliere con zaino leggero. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 28230,
+      "brand": "Nordvia",
+      "weightGrams": 490,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 33.9,
+          "widthCentimeters": 19.3,
+          "heightCentimeters": 9.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 101,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0071",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Giacca facile da regolare anche con i guanti 0071",
+      "description": "Giacca facile da regolare anche con i guanti, indicato per viaggi in campeggio e soste in quota. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 36149,
+      "brand": "Campo Aperto",
+      "weightGrams": 563,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 34.3,
+          "widthCentimeters": 19.5,
+          "heightCentimeters": 9.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 118,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0072",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Attrezzo trekking adatto a trekking in alta quota 0072",
+      "description": "Attrezzo trekking adatto a trekking in alta quota, indicato per cammini alpini e traversate. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 44068,
+      "brand": "Nordvia",
+      "weightGrams": 636,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 34.6,
+          "widthCentimeters": 19.7,
+          "heightCentimeters": 9.9
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 14,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0073",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino resistente per sentieri rocciosi 0073",
+      "description": "Zaino resistente per sentieri rocciosi, indicato per notte all'aperto lontano dai rifugi. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 3987,
+      "brand": "Campo Aperto",
+      "weightGrams": 709,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 35.0,
+          "widthCentimeters": 19.9,
+          "heightCentimeters": 10.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 31,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0074",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Lampada con materiali ad asciugatura rapida 0074",
+      "description": "Lampada con materiali ad asciugatura rapida, indicato per salite prima dell'alba e rientri serali. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 11906,
+      "brand": "Nordvia",
+      "weightGrams": 782,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 35.4,
+          "widthCentimeters": 20.1,
+          "heightCentimeters": 10.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 48,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0075",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda pratico per bivacchi e rifugi 0075",
+      "description": "Tenda pratico per bivacchi e rifugi, indicato per weekend in tenda con meteo variabile. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 19825,
+      "brand": "Campo Aperto",
+      "weightGrams": 855,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 35.8,
+          "widthCentimeters": 20.2,
+          "heightCentimeters": 10.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 65,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0076",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone compatto per campeggio itinerante 0076",
+      "description": "Scarpone compatto per campeggio itinerante, indicato per percorsi umidi tra boschi e torrenti. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 27744,
+      "brand": "Nordvia",
+      "weightGrams": 928,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 36.1,
+          "widthCentimeters": 20.4,
+          "heightCentimeters": 10.4
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 82,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0077",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Attrezzo trekking stabile su terreno irregolare 0077",
+      "description": "Attrezzo trekking stabile su terreno irregolare, indicato per itinerari con dislivello e fondo misto. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 35663,
+      "brand": "Campo Aperto",
+      "weightGrams": 1001,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 36.5,
+          "widthCentimeters": 20.6,
+          "heightCentimeters": 10.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 99,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0078",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Kit sicurezza pensato per percorsi boschivi 0078",
+      "description": "Kit sicurezza pensato per percorsi boschivi, indicato per escursioni giornaliere con zaino leggero. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 43582,
+      "brand": "Nordvia",
+      "weightGrams": 1074,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 36.9,
+          "widthCentimeters": 20.8,
+          "heightCentimeters": 10.6
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 116,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0079",
+      "categoryId": 9,
+      "type": "physical",
+      "name": "Attrezzatura climbing confortevole nelle uscite sotto la pioggia 0079",
+      "description": "Attrezzatura climbing confortevole nelle uscite sotto la pioggia, indicato per viaggi in campeggio e soste in quota. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 3501,
+      "brand": "Campo Aperto",
+      "weightGrams": 1147,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 37.2,
+          "widthCentimeters": 21.0,
+          "heightCentimeters": 10.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 12,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0080",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Lampada leggero per escursioni di più giorni 0080",
+      "description": "Lampada leggero per escursioni di più giorni, indicato per cammini alpini e traversate. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 11420,
+      "brand": "Nordvia",
+      "weightGrams": 1220,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 37.6,
+          "widthCentimeters": 21.2,
+          "heightCentimeters": 10.8
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 29,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0081",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Giacca facile da regolare anche con i guanti 0081",
+      "description": "Giacca facile da regolare anche con i guanti, indicato per notte all'aperto lontano dai rifugi. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 19339,
+      "brand": "Campo Aperto",
+      "weightGrams": 1293,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 38.0,
+          "widthCentimeters": 21.4,
+          "heightCentimeters": 10.9
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 46,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0082",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone adatto a trekking in alta quota 0082",
+      "description": "Scarpone adatto a trekking in alta quota, indicato per salite prima dell'alba e rientri serali. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 27258,
+      "brand": "Nordvia",
+      "weightGrams": 1366,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 38.3,
+          "widthCentimeters": 21.6,
+          "heightCentimeters": 11.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 63,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0083",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo resistente per sentieri rocciosi 0083",
+      "description": "Sacco a pelo resistente per sentieri rocciosi, indicato per weekend in tenda con meteo variabile. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 35177,
+      "brand": "Campo Aperto",
+      "weightGrams": 1439,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 38.7,
+          "widthCentimeters": 21.8,
+          "heightCentimeters": 11.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 80,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0084",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Lampada con materiali ad asciugatura rapida 0084",
+      "description": "Lampada con materiali ad asciugatura rapida, indicato per percorsi umidi tra boschi e torrenti. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 43096,
+      "brand": "Nordvia",
+      "weightGrams": 1512,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 39.1,
+          "widthCentimeters": 22.0,
+          "heightCentimeters": 11.2
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 97,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0085",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino pratico per bivacchi e rifugi 0085",
+      "description": "Zaino pratico per bivacchi e rifugi, indicato per itinerari con dislivello e fondo misto. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 3015,
+      "brand": "Campo Aperto",
+      "weightGrams": 1585,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 39.5,
+          "widthCentimeters": 22.1,
+          "heightCentimeters": 11.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 114,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0086",
+      "categoryId": 11,
+      "type": "physical",
+      "name": "Attrezzo trekking compatto per campeggio itinerante 0086",
+      "description": "Attrezzo trekking compatto per campeggio itinerante, indicato per escursioni giornaliere con zaino leggero. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 10934,
+      "brand": "Nordvia",
+      "weightGrams": 1658,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 39.8,
+          "widthCentimeters": 22.3,
+          "heightCentimeters": 11.5
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 10,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0087",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Giacca stabile su terreno irregolare 0087",
+      "description": "Giacca stabile su terreno irregolare, indicato per viaggi in campeggio e soste in quota. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 18853,
+      "brand": "Campo Aperto",
+      "weightGrams": 1731,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 40.2,
+          "widthCentimeters": 22.5,
+          "heightCentimeters": 11.6
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 27,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0088",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo pensato per percorsi boschivi 0088",
+      "description": "Sacco a pelo pensato per percorsi boschivi, indicato per cammini alpini e traversate. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 26772,
+      "brand": "Nordvia",
+      "weightGrams": 1804,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 40.6,
+          "widthCentimeters": 22.7,
+          "heightCentimeters": 11.7
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 44,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0089",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Giacca confortevole nelle uscite sotto la pioggia 0089",
+      "description": "Giacca confortevole nelle uscite sotto la pioggia, indicato per notte all'aperto lontano dai rifugi. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 34691,
+      "brand": "Campo Aperto",
+      "weightGrams": 1877,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 40.9,
+          "widthCentimeters": 22.9,
+          "heightCentimeters": 11.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 61,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0090",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Kit outdoor leggero per escursioni di più giorni 0090",
+      "description": "Kit outdoor leggero per escursioni di più giorni, indicato per salite prima dell'alba e rientri serali. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 42610,
+      "brand": "Nordvia",
+      "weightGrams": 1950,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 41.3,
+          "widthCentimeters": 23.1,
+          "heightCentimeters": 11.9
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 78,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0091",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda facile da regolare anche con i guanti 0091",
+      "description": "Tenda facile da regolare anche con i guanti, indicato per weekend in tenda con meteo variabile. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 2529,
+      "brand": "Campo Aperto",
+      "weightGrams": 2023,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 41.7,
+          "widthCentimeters": 23.3,
+          "heightCentimeters": 12.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 95,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0092",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo adatto a trekking in alta quota 0092",
+      "description": "Sacco a pelo adatto a trekking in alta quota, indicato per percorsi umidi tra boschi e torrenti. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 10448,
+      "brand": "Nordvia",
+      "weightGrams": 2096,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 42.0,
+          "widthCentimeters": 23.5,
+          "heightCentimeters": 12.1
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 112,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0093",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo resistente per sentieri rocciosi 0093",
+      "description": "Sacco a pelo resistente per sentieri rocciosi, indicato per itinerari con dislivello e fondo misto. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 18367,
+      "brand": "Campo Aperto",
+      "weightGrams": 2169,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 42.4,
+          "widthCentimeters": 23.7,
+          "heightCentimeters": 12.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 8,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0094",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Lampada con materiali ad asciugatura rapida 0094",
+      "description": "Lampada con materiali ad asciugatura rapida, indicato per escursioni giornaliere con zaino leggero. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 26286,
+      "brand": "Nordvia",
+      "weightGrams": 2242,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 42.8,
+          "widthCentimeters": 23.9,
+          "heightCentimeters": 12.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 25,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0095",
+      "categoryId": 5,
+      "type": "physical",
+      "name": "Giacca pratico per bivacchi e rifugi 0095",
+      "description": "Giacca pratico per bivacchi e rifugi, indicato per viaggi in campeggio e soste in quota. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 34205,
+      "brand": "Campo Aperto",
+      "weightGrams": 2315,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 43.1,
+          "widthCentimeters": 24.1,
+          "heightCentimeters": 12.4
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 42,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0096",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino compatto per campeggio itinerante 0096",
+      "description": "Zaino compatto per campeggio itinerante, indicato per cammini alpini e traversate. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 42124,
+      "brand": "Nordvia",
+      "weightGrams": 2388,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 43.5,
+          "widthCentimeters": 24.2,
+          "heightCentimeters": 12.6
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 59,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0097",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda stabile su terreno irregolare 0097",
+      "description": "Tenda stabile su terreno irregolare, indicato per notte all'aperto lontano dai rifugi. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 2043,
+      "brand": "Campo Aperto",
+      "weightGrams": 2461,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 43.9,
+          "widthCentimeters": 24.4,
+          "heightCentimeters": 12.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 76,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0098",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Accessorio campeggio pensato per percorsi boschivi 0098",
+      "description": "Accessorio campeggio pensato per percorsi boschivi, indicato per salite prima dell'alba e rientri serali. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 9962,
+      "brand": "Nordvia",
+      "weightGrams": 2534,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 44.3,
+          "widthCentimeters": 24.6,
+          "heightCentimeters": 12.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 93,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0099",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda confortevole nelle uscite sotto la pioggia 0099",
+      "description": "Tenda confortevole nelle uscite sotto la pioggia, indicato per weekend in tenda con meteo variabile. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 17881,
+      "brand": "Campo Aperto",
+      "weightGrams": 2607,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 44.6,
+          "widthCentimeters": 24.8,
+          "heightCentimeters": 12.9
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 110,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0100",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Kit sicurezza leggero per escursioni di più giorni 0100",
+      "description": "Kit sicurezza leggero per escursioni di più giorni, indicato per percorsi umidi tra boschi e torrenti. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 25800,
+      "brand": "Nordvia",
+      "weightGrams": 2680,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 45.0,
+          "widthCentimeters": 25.0,
+          "heightCentimeters": 13.0
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 6,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0101",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Accessorio campeggio facile da regolare anche con i guanti 0101",
+      "description": "Accessorio campeggio facile da regolare anche con i guanti, indicato per itinerari con dislivello e fondo misto. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 33719,
+      "brand": "Campo Aperto",
+      "weightGrams": 2753,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 45.4,
+          "widthCentimeters": 25.2,
+          "heightCentimeters": 13.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 23,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0102",
+      "categoryId": 2,
+      "type": "physical",
+      "name": "Sacco a pelo adatto a trekking in alta quota 0102",
+      "description": "Sacco a pelo adatto a trekking in alta quota, indicato per escursioni giornaliere con zaino leggero. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 41638,
+      "brand": "Nordvia",
+      "weightGrams": 2826,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 45.7,
+          "widthCentimeters": 25.4,
+          "heightCentimeters": 13.2
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 40,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0103",
+      "categoryId": 7,
+      "type": "physical",
+      "name": "Lampada resistente per sentieri rocciosi 0103",
+      "description": "Lampada resistente per sentieri rocciosi, indicato per viaggi in campeggio e soste in quota. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 49557,
+      "brand": "Campo Aperto",
+      "weightGrams": 2899,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 46.1,
+          "widthCentimeters": 25.6,
+          "heightCentimeters": 13.3
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 57,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0104",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Accessorio campeggio con materiali ad asciugatura rapida 0104",
+      "description": "Accessorio campeggio con materiali ad asciugatura rapida, indicato per cammini alpini e traversate. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 9476,
+      "brand": "Nordvia",
+      "weightGrams": 2972,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 46.5,
+          "widthCentimeters": 25.8,
+          "heightCentimeters": 13.4
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 74,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0105",
+      "categoryId": 4,
+      "type": "physical",
+      "name": "Scarpone pratico per bivacchi e rifugi 0105",
+      "description": "Scarpone pratico per bivacchi e rifugi, indicato per notte all'aperto lontano dai rifugi. La costruzione in tessuto impermeabile offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 17395,
+      "brand": "Campo Aperto",
+      "weightGrams": 3045,
+      "specifications": {
+        "material": "tessuto impermeabile",
+        "dimensions": {
+          "lengthCentimeters": 46.9,
+          "widthCentimeters": 25.9,
+          "heightCentimeters": 13.6
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 91,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0106",
+      "categoryId": 8,
+      "type": "physical",
+      "name": "Kit sicurezza compatto per campeggio itinerante 0106",
+      "description": "Kit sicurezza compatto per campeggio itinerante, indicato per salite prima dell'alba e rientri serali. La costruzione in acciaio inox offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 25314,
+      "brand": "Nordvia",
+      "weightGrams": 3118,
+      "specifications": {
+        "material": "acciaio inox",
+        "dimensions": {
+          "lengthCentimeters": 47.2,
+          "widthCentimeters": 26.1,
+          "heightCentimeters": 13.7
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 108,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0107",
+      "categoryId": 3,
+      "type": "physical",
+      "name": "Zaino stabile su terreno irregolare 0107",
+      "description": "Zaino stabile su terreno irregolare, indicato per weekend in tenda con meteo variabile. La costruzione in materiale riciclato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 33233,
+      "brand": "Campo Aperto",
+      "weightGrams": 3191,
+      "specifications": {
+        "material": "materiale riciclato",
+        "dimensions": {
+          "lengthCentimeters": 47.6,
+          "widthCentimeters": 26.3,
+          "heightCentimeters": 13.8
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 4,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0108",
+      "categoryId": 10,
+      "type": "physical",
+      "name": "Accessorio campeggio pensato per percorsi boschivi 0108",
+      "description": "Accessorio campeggio pensato per percorsi boschivi, indicato per percorsi umidi tra boschi e torrenti. La costruzione in nylon ripstop offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 41152,
+      "brand": "Nordvia",
+      "weightGrams": 3264,
+      "specifications": {
+        "material": "nylon ripstop",
+        "dimensions": {
+          "lengthCentimeters": 48.0,
+          "widthCentimeters": 26.5,
+          "heightCentimeters": 13.9
+        },
+        "careInstructions": "Asciugare all'aria e non riporre bagnato."
+      },
+      "isCurated": false,
+      "inventoryQuantity": 21,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0109",
+      "categoryId": 1,
+      "type": "physical",
+      "name": "Tenda confortevole nelle uscite sotto la pioggia 0109",
+      "description": "Tenda confortevole nelle uscite sotto la pioggia, indicato per itinerari con dislivello e fondo misto. La costruzione in poliestere tecnico offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 49071,
+      "brand": "Campo Aperto",
+      "weightGrams": 3337,
+      "specifications": {
+        "material": "poliestere tecnico",
+        "dimensions": {
+          "lengthCentimeters": 48.3,
+          "widthCentimeters": 26.7,
+          "heightCentimeters": 14.0
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 38,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    },
+    {
+      "code": "OUT-0110",
+      "categoryId": 6,
+      "type": "physical",
+      "name": "Kit outdoor leggero per escursioni di più giorni 0110",
+      "description": "Kit outdoor leggero per escursioni di più giorni, indicato per escursioni giornaliere con zaino leggero. La costruzione in alluminio anodizzato offre una soluzione affidabile per organizzare l'attrezzatura e affrontare condizioni variabili.",
+      "priceCents": 8990,
+      "brand": "Nordvia",
+      "weightGrams": 3410,
+      "specifications": {
+        "material": "alluminio anodizzato",
+        "dimensions": {
+          "lengthCentimeters": 48.7,
+          "widthCentimeters": 26.9,
+          "heightCentimeters": 14.1
+        },
+        "careInstructions": null
+      },
+      "isCurated": false,
+      "inventoryQuantity": 55,
+      "downloadFormat": null,
+      "fileSizeBytes": null
+    }
+  ],
+  "reviews": [
+    {
+      "sequence": 1,
+      "productCode": "OUT-0005",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-02-07T00:01:00Z"
+    },
+    {
+      "sequence": 2,
+      "productCode": "OUT-0006",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-03-15T00:02:00Z"
+    },
+    {
+      "sequence": 3,
+      "productCode": "OUT-0007",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-04-21T00:03:00Z"
+    },
+    {
+      "sequence": 4,
+      "productCode": "OUT-0008",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-05-28T00:04:00Z"
+    },
+    {
+      "sequence": 5,
+      "productCode": "OUT-0009",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-07-04T00:05:00Z"
+    },
+    {
+      "sequence": 6,
+      "productCode": "OUT-0010",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-08-10T00:06:00Z"
+    },
+    {
+      "sequence": 7,
+      "productCode": "OUT-0011",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-09-16T00:07:00Z"
+    },
+    {
+      "sequence": 8,
+      "productCode": "OUT-0012",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-10-23T00:08:00Z"
+    },
+    {
+      "sequence": 9,
+      "productCode": "OUT-0013",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-11-29T00:09:00Z"
+    },
+    {
+      "sequence": 10,
+      "productCode": "OUT-0013",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-01-05T00:10:00Z"
+    },
+    {
+      "sequence": 11,
+      "productCode": "OUT-0013",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-02-11T00:11:00Z"
+    },
+    {
+      "sequence": 12,
+      "productCode": "OUT-0013",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-03-20T00:12:00Z"
+    },
+    {
+      "sequence": 13,
+      "productCode": "OUT-0013",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-04-26T00:13:00Z"
+    },
+    {
+      "sequence": 14,
+      "productCode": "OUT-0013",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-06-02T00:14:00Z"
+    },
+    {
+      "sequence": 15,
+      "productCode": "OUT-0013",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-07-09T00:15:00Z"
+    },
+    {
+      "sequence": 16,
+      "productCode": "OUT-0014",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-08-15T00:16:00Z"
+    },
+    {
+      "sequence": 17,
+      "productCode": "OUT-0014",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-09-21T00:17:00Z"
+    },
+    {
+      "sequence": 18,
+      "productCode": "OUT-0014",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-10-28T00:18:00Z"
+    },
+    {
+      "sequence": 19,
+      "productCode": "OUT-0014",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-01-04T00:19:00Z"
+    },
+    {
+      "sequence": 20,
+      "productCode": "OUT-0014",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-02-10T00:20:00Z"
+    },
+    {
+      "sequence": 21,
+      "productCode": "OUT-0014",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-03-18T00:21:00Z"
+    },
+    {
+      "sequence": 22,
+      "productCode": "OUT-0014",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-04-24T00:22:00Z"
+    },
+    {
+      "sequence": 23,
+      "productCode": "OUT-0015",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-05-31T00:23:00Z"
+    },
+    {
+      "sequence": 24,
+      "productCode": "OUT-0015",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-07-07T00:24:00Z"
+    },
+    {
+      "sequence": 25,
+      "productCode": "OUT-0015",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-08-13T00:25:00Z"
+    },
+    {
+      "sequence": 26,
+      "productCode": "OUT-0015",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-09-19T00:26:00Z"
+    },
+    {
+      "sequence": 27,
+      "productCode": "OUT-0015",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-10-26T00:27:00Z"
+    },
+    {
+      "sequence": 28,
+      "productCode": "OUT-0015",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-12-02T00:28:00Z"
+    },
+    {
+      "sequence": 29,
+      "productCode": "OUT-0015",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-01-08T00:29:00Z"
+    },
+    {
+      "sequence": 30,
+      "productCode": "OUT-0016",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-02-14T00:30:00Z"
+    },
+    {
+      "sequence": 31,
+      "productCode": "OUT-0016",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-03-23T00:31:00Z"
+    },
+    {
+      "sequence": 32,
+      "productCode": "OUT-0016",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-04-29T00:32:00Z"
+    },
+    {
+      "sequence": 33,
+      "productCode": "OUT-0016",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-06-05T00:33:00Z"
+    },
+    {
+      "sequence": 34,
+      "productCode": "OUT-0016",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-07-12T00:34:00Z"
+    },
+    {
+      "sequence": 35,
+      "productCode": "OUT-0016",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-08-18T00:35:00Z"
+    },
+    {
+      "sequence": 36,
+      "productCode": "OUT-0016",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-09-24T00:36:00Z"
+    },
+    {
+      "sequence": 37,
+      "productCode": "OUT-0017",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-10-31T00:37:00Z"
+    },
+    {
+      "sequence": 38,
+      "productCode": "OUT-0017",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-01-07T00:38:00Z"
+    },
+    {
+      "sequence": 39,
+      "productCode": "OUT-0017",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-02-13T00:39:00Z"
+    },
+    {
+      "sequence": 40,
+      "productCode": "OUT-0017",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-03-21T00:40:00Z"
+    },
+    {
+      "sequence": 41,
+      "productCode": "OUT-0017",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-04-27T00:41:00Z"
+    },
+    {
+      "sequence": 42,
+      "productCode": "OUT-0017",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-06-03T00:42:00Z"
+    },
+    {
+      "sequence": 43,
+      "productCode": "OUT-0017",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-07-10T00:43:00Z"
+    },
+    {
+      "sequence": 44,
+      "productCode": "OUT-0018",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-08-16T00:44:00Z"
+    },
+    {
+      "sequence": 45,
+      "productCode": "OUT-0018",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-09-22T00:45:00Z"
+    },
+    {
+      "sequence": 46,
+      "productCode": "OUT-0018",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-10-29T00:46:00Z"
+    },
+    {
+      "sequence": 47,
+      "productCode": "OUT-0018",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-12-05T00:47:00Z"
+    },
+    {
+      "sequence": 48,
+      "productCode": "OUT-0018",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-01-11T00:48:00Z"
+    },
+    {
+      "sequence": 49,
+      "productCode": "OUT-0018",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-02-17T00:49:00Z"
+    },
+    {
+      "sequence": 50,
+      "productCode": "OUT-0018",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-03-26T00:50:00Z"
+    },
+    {
+      "sequence": 51,
+      "productCode": "OUT-0019",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-05-02T00:51:00Z"
+    },
+    {
+      "sequence": 52,
+      "productCode": "OUT-0019",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-06-08T00:52:00Z"
+    },
+    {
+      "sequence": 53,
+      "productCode": "OUT-0019",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-07-15T00:53:00Z"
+    },
+    {
+      "sequence": 54,
+      "productCode": "OUT-0019",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-08-21T00:54:00Z"
+    },
+    {
+      "sequence": 55,
+      "productCode": "OUT-0019",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-09-27T00:55:00Z"
+    },
+    {
+      "sequence": 56,
+      "productCode": "OUT-0019",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-11-03T00:56:00Z"
+    },
+    {
+      "sequence": 57,
+      "productCode": "OUT-0019",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-01-10T00:57:00Z"
+    },
+    {
+      "sequence": 58,
+      "productCode": "OUT-0020",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-02-16T00:58:00Z"
+    },
+    {
+      "sequence": 59,
+      "productCode": "OUT-0020",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-03-24T00:59:00Z"
+    },
+    {
+      "sequence": 60,
+      "productCode": "OUT-0020",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-04-30T01:00:00Z"
+    },
+    {
+      "sequence": 61,
+      "productCode": "OUT-0020",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-06-06T01:01:00Z"
+    },
+    {
+      "sequence": 62,
+      "productCode": "OUT-0020",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-07-13T01:02:00Z"
+    },
+    {
+      "sequence": 63,
+      "productCode": "OUT-0020",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-08-19T01:03:00Z"
+    },
+    {
+      "sequence": 64,
+      "productCode": "OUT-0020",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-09-25T01:04:00Z"
+    },
+    {
+      "sequence": 65,
+      "productCode": "OUT-0021",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-11-01T01:05:00Z"
+    },
+    {
+      "sequence": 66,
+      "productCode": "OUT-0021",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-12-08T01:06:00Z"
+    },
+    {
+      "sequence": 67,
+      "productCode": "OUT-0021",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-01-14T01:07:00Z"
+    },
+    {
+      "sequence": 68,
+      "productCode": "OUT-0021",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-02-20T01:08:00Z"
+    },
+    {
+      "sequence": 69,
+      "productCode": "OUT-0022",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-03-29T01:09:00Z"
+    },
+    {
+      "sequence": 70,
+      "productCode": "OUT-0022",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-05-05T01:10:00Z"
+    },
+    {
+      "sequence": 71,
+      "productCode": "OUT-0022",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-06-11T01:11:00Z"
+    },
+    {
+      "sequence": 72,
+      "productCode": "OUT-0022",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-07-18T01:12:00Z"
+    },
+    {
+      "sequence": 73,
+      "productCode": "OUT-0023",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-08-24T01:13:00Z"
+    },
+    {
+      "sequence": 74,
+      "productCode": "OUT-0023",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-09-30T01:14:00Z"
+    },
+    {
+      "sequence": 75,
+      "productCode": "OUT-0023",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-11-06T01:15:00Z"
+    },
+    {
+      "sequence": 76,
+      "productCode": "OUT-0023",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-01-13T01:16:00Z"
+    },
+    {
+      "sequence": 77,
+      "productCode": "OUT-0024",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-02-19T01:17:00Z"
+    },
+    {
+      "sequence": 78,
+      "productCode": "OUT-0024",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-03-27T01:18:00Z"
+    },
+    {
+      "sequence": 79,
+      "productCode": "OUT-0024",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-05-03T01:19:00Z"
+    },
+    {
+      "sequence": 80,
+      "productCode": "OUT-0024",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-06-09T01:20:00Z"
+    },
+    {
+      "sequence": 81,
+      "productCode": "OUT-0025",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-07-16T01:21:00Z"
+    },
+    {
+      "sequence": 82,
+      "productCode": "OUT-0025",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-08-22T01:22:00Z"
+    },
+    {
+      "sequence": 83,
+      "productCode": "OUT-0025",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-09-28T01:23:00Z"
+    },
+    {
+      "sequence": 84,
+      "productCode": "OUT-0025",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-11-04T01:24:00Z"
+    },
+    {
+      "sequence": 85,
+      "productCode": "OUT-0026",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-12-11T01:25:00Z"
+    },
+    {
+      "sequence": 86,
+      "productCode": "OUT-0026",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-01-17T01:26:00Z"
+    },
+    {
+      "sequence": 87,
+      "productCode": "OUT-0026",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-02-23T01:27:00Z"
+    },
+    {
+      "sequence": 88,
+      "productCode": "OUT-0026",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-04-01T01:28:00Z"
+    },
+    {
+      "sequence": 89,
+      "productCode": "OUT-0027",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-05-08T01:29:00Z"
+    },
+    {
+      "sequence": 90,
+      "productCode": "OUT-0027",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-06-14T01:30:00Z"
+    },
+    {
+      "sequence": 91,
+      "productCode": "OUT-0027",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-07-21T01:31:00Z"
+    },
+    {
+      "sequence": 92,
+      "productCode": "OUT-0027",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-08-27T01:32:00Z"
+    },
+    {
+      "sequence": 93,
+      "productCode": "OUT-0028",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-10-03T01:33:00Z"
+    },
+    {
+      "sequence": 94,
+      "productCode": "OUT-0028",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-11-09T01:34:00Z"
+    },
+    {
+      "sequence": 95,
+      "productCode": "OUT-0028",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-01-16T01:35:00Z"
+    },
+    {
+      "sequence": 96,
+      "productCode": "OUT-0028",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-02-22T01:36:00Z"
+    },
+    {
+      "sequence": 97,
+      "productCode": "OUT-0029",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-03-30T01:37:00Z"
+    },
+    {
+      "sequence": 98,
+      "productCode": "OUT-0029",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-05-06T01:38:00Z"
+    },
+    {
+      "sequence": 99,
+      "productCode": "OUT-0029",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-06-12T01:39:00Z"
+    },
+    {
+      "sequence": 100,
+      "productCode": "OUT-0029",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-07-19T01:40:00Z"
+    },
+    {
+      "sequence": 101,
+      "productCode": "OUT-0030",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-08-25T01:41:00Z"
+    },
+    {
+      "sequence": 102,
+      "productCode": "OUT-0030",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-10-01T01:42:00Z"
+    },
+    {
+      "sequence": 103,
+      "productCode": "OUT-0030",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-11-07T01:43:00Z"
+    },
+    {
+      "sequence": 104,
+      "productCode": "OUT-0030",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-12-14T01:44:00Z"
+    },
+    {
+      "sequence": 105,
+      "productCode": "OUT-0031",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-01-20T01:45:00Z"
+    },
+    {
+      "sequence": 106,
+      "productCode": "OUT-0031",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-02-26T01:46:00Z"
+    },
+    {
+      "sequence": 107,
+      "productCode": "OUT-0031",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-04-04T01:47:00Z"
+    },
+    {
+      "sequence": 108,
+      "productCode": "OUT-0031",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-05-11T01:48:00Z"
+    },
+    {
+      "sequence": 109,
+      "productCode": "OUT-0032",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-06-17T01:49:00Z"
+    },
+    {
+      "sequence": 110,
+      "productCode": "OUT-0032",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-07-24T01:50:00Z"
+    },
+    {
+      "sequence": 111,
+      "productCode": "OUT-0032",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-08-30T01:51:00Z"
+    },
+    {
+      "sequence": 112,
+      "productCode": "OUT-0032",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-10-06T01:52:00Z"
+    },
+    {
+      "sequence": 113,
+      "productCode": "OUT-0033",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-11-12T01:53:00Z"
+    },
+    {
+      "sequence": 114,
+      "productCode": "OUT-0033",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-01-19T01:54:00Z"
+    },
+    {
+      "sequence": 115,
+      "productCode": "OUT-0033",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-02-25T01:55:00Z"
+    },
+    {
+      "sequence": 116,
+      "productCode": "OUT-0033",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-04-02T01:56:00Z"
+    },
+    {
+      "sequence": 117,
+      "productCode": "OUT-0034",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-05-09T01:57:00Z"
+    },
+    {
+      "sequence": 118,
+      "productCode": "OUT-0034",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-06-15T01:58:00Z"
+    },
+    {
+      "sequence": 119,
+      "productCode": "OUT-0034",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-07-22T01:59:00Z"
+    },
+    {
+      "sequence": 120,
+      "productCode": "OUT-0034",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-08-28T02:00:00Z"
+    },
+    {
+      "sequence": 121,
+      "productCode": "OUT-0035",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-10-04T02:01:00Z"
+    },
+    {
+      "sequence": 122,
+      "productCode": "OUT-0035",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-11-10T02:02:00Z"
+    },
+    {
+      "sequence": 123,
+      "productCode": "OUT-0035",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-12-17T02:03:00Z"
+    },
+    {
+      "sequence": 124,
+      "productCode": "OUT-0035",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-01-23T02:04:00Z"
+    },
+    {
+      "sequence": 125,
+      "productCode": "OUT-0036",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-03-01T02:05:00Z"
+    },
+    {
+      "sequence": 126,
+      "productCode": "OUT-0036",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-04-07T02:06:00Z"
+    },
+    {
+      "sequence": 127,
+      "productCode": "OUT-0036",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-05-14T02:07:00Z"
+    },
+    {
+      "sequence": 128,
+      "productCode": "OUT-0036",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-06-20T02:08:00Z"
+    },
+    {
+      "sequence": 129,
+      "productCode": "OUT-0037",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-07-27T02:09:00Z"
+    },
+    {
+      "sequence": 130,
+      "productCode": "OUT-0037",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-09-02T02:10:00Z"
+    },
+    {
+      "sequence": 131,
+      "productCode": "OUT-0037",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-10-09T02:11:00Z"
+    },
+    {
+      "sequence": 132,
+      "productCode": "OUT-0037",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-11-15T02:12:00Z"
+    },
+    {
+      "sequence": 133,
+      "productCode": "OUT-0038",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-01-22T02:13:00Z"
+    },
+    {
+      "sequence": 134,
+      "productCode": "OUT-0038",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-02-28T02:14:00Z"
+    },
+    {
+      "sequence": 135,
+      "productCode": "OUT-0038",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-04-05T02:15:00Z"
+    },
+    {
+      "sequence": 136,
+      "productCode": "OUT-0038",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-05-12T02:16:00Z"
+    },
+    {
+      "sequence": 137,
+      "productCode": "OUT-0039",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-06-18T02:17:00Z"
+    },
+    {
+      "sequence": 138,
+      "productCode": "OUT-0039",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-07-25T02:18:00Z"
+    },
+    {
+      "sequence": 139,
+      "productCode": "OUT-0039",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-08-31T02:19:00Z"
+    },
+    {
+      "sequence": 140,
+      "productCode": "OUT-0039",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-10-07T02:20:00Z"
+    },
+    {
+      "sequence": 141,
+      "productCode": "OUT-0040",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-11-13T02:21:00Z"
+    },
+    {
+      "sequence": 142,
+      "productCode": "OUT-0040",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-12-20T02:22:00Z"
+    },
+    {
+      "sequence": 143,
+      "productCode": "OUT-0040",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-01-26T02:23:00Z"
+    },
+    {
+      "sequence": 144,
+      "productCode": "OUT-0040",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-03-04T02:24:00Z"
+    },
+    {
+      "sequence": 145,
+      "productCode": "OUT-0041",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-04-10T02:25:00Z"
+    },
+    {
+      "sequence": 146,
+      "productCode": "OUT-0041",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-05-17T02:26:00Z"
+    },
+    {
+      "sequence": 147,
+      "productCode": "OUT-0041",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-06-23T02:27:00Z"
+    },
+    {
+      "sequence": 148,
+      "productCode": "OUT-0041",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-07-30T02:28:00Z"
+    },
+    {
+      "sequence": 149,
+      "productCode": "OUT-0041",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-09-05T02:29:00Z"
+    },
+    {
+      "sequence": 150,
+      "productCode": "OUT-0042",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-10-12T02:30:00Z"
+    },
+    {
+      "sequence": 151,
+      "productCode": "OUT-0042",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-11-18T02:31:00Z"
+    },
+    {
+      "sequence": 152,
+      "productCode": "OUT-0042",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-01-25T02:32:00Z"
+    },
+    {
+      "sequence": 153,
+      "productCode": "OUT-0042",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-03-02T02:33:00Z"
+    },
+    {
+      "sequence": 154,
+      "productCode": "OUT-0042",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-04-08T02:34:00Z"
+    },
+    {
+      "sequence": 155,
+      "productCode": "OUT-0043",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-05-15T02:35:00Z"
+    },
+    {
+      "sequence": 156,
+      "productCode": "OUT-0043",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-06-21T02:36:00Z"
+    },
+    {
+      "sequence": 157,
+      "productCode": "OUT-0043",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-07-28T02:37:00Z"
+    },
+    {
+      "sequence": 158,
+      "productCode": "OUT-0043",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-09-03T02:38:00Z"
+    },
+    {
+      "sequence": 159,
+      "productCode": "OUT-0043",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-10-10T02:39:00Z"
+    },
+    {
+      "sequence": 160,
+      "productCode": "OUT-0044",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-11-16T02:40:00Z"
+    },
+    {
+      "sequence": 161,
+      "productCode": "OUT-0044",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-12-23T02:41:00Z"
+    },
+    {
+      "sequence": 162,
+      "productCode": "OUT-0044",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-01-29T02:42:00Z"
+    },
+    {
+      "sequence": 163,
+      "productCode": "OUT-0044",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-03-07T02:43:00Z"
+    },
+    {
+      "sequence": 164,
+      "productCode": "OUT-0044",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-04-13T02:44:00Z"
+    },
+    {
+      "sequence": 165,
+      "productCode": "OUT-0045",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-05-20T02:45:00Z"
+    },
+    {
+      "sequence": 166,
+      "productCode": "OUT-0045",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-06-26T02:46:00Z"
+    },
+    {
+      "sequence": 167,
+      "productCode": "OUT-0045",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-08-02T02:47:00Z"
+    },
+    {
+      "sequence": 168,
+      "productCode": "OUT-0045",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-09-08T02:48:00Z"
+    },
+    {
+      "sequence": 169,
+      "productCode": "OUT-0045",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-10-15T02:49:00Z"
+    },
+    {
+      "sequence": 170,
+      "productCode": "OUT-0046",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-11-21T02:50:00Z"
+    },
+    {
+      "sequence": 171,
+      "productCode": "OUT-0046",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-01-28T02:51:00Z"
+    },
+    {
+      "sequence": 172,
+      "productCode": "OUT-0046",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-03-05T02:52:00Z"
+    },
+    {
+      "sequence": 173,
+      "productCode": "OUT-0046",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-04-11T02:53:00Z"
+    },
+    {
+      "sequence": 174,
+      "productCode": "OUT-0046",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-05-18T02:54:00Z"
+    },
+    {
+      "sequence": 175,
+      "productCode": "OUT-0047",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-06-24T02:55:00Z"
+    },
+    {
+      "sequence": 176,
+      "productCode": "OUT-0047",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-07-31T02:56:00Z"
+    },
+    {
+      "sequence": 177,
+      "productCode": "OUT-0047",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-09-06T02:57:00Z"
+    },
+    {
+      "sequence": 178,
+      "productCode": "OUT-0047",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-10-13T02:58:00Z"
+    },
+    {
+      "sequence": 179,
+      "productCode": "OUT-0047",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-11-19T02:59:00Z"
+    },
+    {
+      "sequence": 180,
+      "productCode": "OUT-0048",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-12-26T03:00:00Z"
+    },
+    {
+      "sequence": 181,
+      "productCode": "OUT-0048",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-02-01T03:01:00Z"
+    },
+    {
+      "sequence": 182,
+      "productCode": "OUT-0048",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-03-10T03:02:00Z"
+    },
+    {
+      "sequence": 183,
+      "productCode": "OUT-0048",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-04-16T03:03:00Z"
+    },
+    {
+      "sequence": 184,
+      "productCode": "OUT-0048",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-05-23T03:04:00Z"
+    },
+    {
+      "sequence": 185,
+      "productCode": "OUT-0049",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-06-29T03:05:00Z"
+    },
+    {
+      "sequence": 186,
+      "productCode": "OUT-0049",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-08-05T03:06:00Z"
+    },
+    {
+      "sequence": 187,
+      "productCode": "OUT-0049",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-09-11T03:07:00Z"
+    },
+    {
+      "sequence": 188,
+      "productCode": "OUT-0049",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-10-18T03:08:00Z"
+    },
+    {
+      "sequence": 189,
+      "productCode": "OUT-0049",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-11-24T03:09:00Z"
+    },
+    {
+      "sequence": 190,
+      "productCode": "OUT-0050",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-01-31T03:10:00Z"
+    },
+    {
+      "sequence": 191,
+      "productCode": "OUT-0050",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-03-08T03:11:00Z"
+    },
+    {
+      "sequence": 192,
+      "productCode": "OUT-0050",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-04-14T03:12:00Z"
+    },
+    {
+      "sequence": 193,
+      "productCode": "OUT-0050",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-05-21T03:13:00Z"
+    },
+    {
+      "sequence": 194,
+      "productCode": "OUT-0050",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-06-27T03:14:00Z"
+    },
+    {
+      "sequence": 195,
+      "productCode": "OUT-0051",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-08-03T03:15:00Z"
+    },
+    {
+      "sequence": 196,
+      "productCode": "OUT-0051",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-09-09T03:16:00Z"
+    },
+    {
+      "sequence": 197,
+      "productCode": "OUT-0051",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-10-16T03:17:00Z"
+    },
+    {
+      "sequence": 198,
+      "productCode": "OUT-0052",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-11-22T03:18:00Z"
+    },
+    {
+      "sequence": 199,
+      "productCode": "OUT-0052",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-12-29T03:19:00Z"
+    },
+    {
+      "sequence": 200,
+      "productCode": "OUT-0052",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-02-04T03:20:00Z"
+    },
+    {
+      "sequence": 201,
+      "productCode": "OUT-0053",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-03-13T03:21:00Z"
+    },
+    {
+      "sequence": 202,
+      "productCode": "OUT-0053",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-04-19T03:22:00Z"
+    },
+    {
+      "sequence": 203,
+      "productCode": "OUT-0053",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-05-26T03:23:00Z"
+    },
+    {
+      "sequence": 204,
+      "productCode": "OUT-0054",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-07-02T03:24:00Z"
+    },
+    {
+      "sequence": 205,
+      "productCode": "OUT-0054",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-08-08T03:25:00Z"
+    },
+    {
+      "sequence": 206,
+      "productCode": "OUT-0054",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-09-14T03:26:00Z"
+    },
+    {
+      "sequence": 207,
+      "productCode": "OUT-0055",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-10-21T03:27:00Z"
+    },
+    {
+      "sequence": 208,
+      "productCode": "OUT-0055",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-11-27T03:28:00Z"
+    },
+    {
+      "sequence": 209,
+      "productCode": "OUT-0055",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-02-03T03:29:00Z"
+    },
+    {
+      "sequence": 210,
+      "productCode": "OUT-0056",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-03-11T03:30:00Z"
+    },
+    {
+      "sequence": 211,
+      "productCode": "OUT-0056",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-04-17T03:31:00Z"
+    },
+    {
+      "sequence": 212,
+      "productCode": "OUT-0056",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-05-24T03:32:00Z"
+    },
+    {
+      "sequence": 213,
+      "productCode": "OUT-0057",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-06-30T03:33:00Z"
+    },
+    {
+      "sequence": 214,
+      "productCode": "OUT-0057",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-08-06T03:34:00Z"
+    },
+    {
+      "sequence": 215,
+      "productCode": "OUT-0057",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-09-12T03:35:00Z"
+    },
+    {
+      "sequence": 216,
+      "productCode": "OUT-0058",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-10-19T03:36:00Z"
+    },
+    {
+      "sequence": 217,
+      "productCode": "OUT-0058",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-11-25T03:37:00Z"
+    },
+    {
+      "sequence": 218,
+      "productCode": "OUT-0058",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-01-01T03:38:00Z"
+    },
+    {
+      "sequence": 219,
+      "productCode": "OUT-0059",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-02-07T03:39:00Z"
+    },
+    {
+      "sequence": 220,
+      "productCode": "OUT-0059",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-03-16T03:40:00Z"
+    },
+    {
+      "sequence": 221,
+      "productCode": "OUT-0059",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-04-22T03:41:00Z"
+    },
+    {
+      "sequence": 222,
+      "productCode": "OUT-0060",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-05-29T03:42:00Z"
+    },
+    {
+      "sequence": 223,
+      "productCode": "OUT-0060",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-07-05T03:43:00Z"
+    },
+    {
+      "sequence": 224,
+      "productCode": "OUT-0060",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-08-11T03:44:00Z"
+    },
+    {
+      "sequence": 225,
+      "productCode": "OUT-0061",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-09-17T03:45:00Z"
+    },
+    {
+      "sequence": 226,
+      "productCode": "OUT-0061",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-10-24T03:46:00Z"
+    },
+    {
+      "sequence": 227,
+      "productCode": "OUT-0061",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-11-30T03:47:00Z"
+    },
+    {
+      "sequence": 228,
+      "productCode": "OUT-0062",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-02-06T03:48:00Z"
+    },
+    {
+      "sequence": 229,
+      "productCode": "OUT-0062",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-03-14T03:49:00Z"
+    },
+    {
+      "sequence": 230,
+      "productCode": "OUT-0062",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-04-20T03:50:00Z"
+    },
+    {
+      "sequence": 231,
+      "productCode": "OUT-0063",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-05-27T03:51:00Z"
+    },
+    {
+      "sequence": 232,
+      "productCode": "OUT-0063",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-07-03T03:52:00Z"
+    },
+    {
+      "sequence": 233,
+      "productCode": "OUT-0063",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-08-09T03:53:00Z"
+    },
+    {
+      "sequence": 234,
+      "productCode": "OUT-0064",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-09-15T03:54:00Z"
+    },
+    {
+      "sequence": 235,
+      "productCode": "OUT-0064",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-10-22T03:55:00Z"
+    },
+    {
+      "sequence": 236,
+      "productCode": "OUT-0064",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-11-28T03:56:00Z"
+    },
+    {
+      "sequence": 237,
+      "productCode": "OUT-0065",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-01-04T03:57:00Z"
+    },
+    {
+      "sequence": 238,
+      "productCode": "OUT-0065",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-02-10T03:58:00Z"
+    },
+    {
+      "sequence": 239,
+      "productCode": "OUT-0065",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-03-19T03:59:00Z"
+    },
+    {
+      "sequence": 240,
+      "productCode": "OUT-0066",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-04-25T04:00:00Z"
+    },
+    {
+      "sequence": 241,
+      "productCode": "OUT-0066",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-06-01T04:01:00Z"
+    },
+    {
+      "sequence": 242,
+      "productCode": "OUT-0066",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-07-08T04:02:00Z"
+    },
+    {
+      "sequence": 243,
+      "productCode": "OUT-0067",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-08-14T04:03:00Z"
+    },
+    {
+      "sequence": 244,
+      "productCode": "OUT-0067",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-09-20T04:04:00Z"
+    },
+    {
+      "sequence": 245,
+      "productCode": "OUT-0067",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-10-27T04:05:00Z"
+    },
+    {
+      "sequence": 246,
+      "productCode": "OUT-0068",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-01-03T04:06:00Z"
+    },
+    {
+      "sequence": 247,
+      "productCode": "OUT-0068",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-02-09T04:07:00Z"
+    },
+    {
+      "sequence": 248,
+      "productCode": "OUT-0068",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-03-17T04:08:00Z"
+    },
+    {
+      "sequence": 249,
+      "productCode": "OUT-0069",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2024-04-23T04:09:00Z"
+    },
+    {
+      "sequence": 250,
+      "productCode": "OUT-0069",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-05-30T04:10:00Z"
+    },
+    {
+      "sequence": 251,
+      "productCode": "OUT-0069",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-07-06T04:11:00Z"
+    },
+    {
+      "sequence": 252,
+      "productCode": "OUT-0070",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-08-12T04:12:00Z"
+    },
+    {
+      "sequence": 253,
+      "productCode": "OUT-0070",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2024-09-18T04:13:00Z"
+    },
+    {
+      "sequence": 254,
+      "productCode": "OUT-0070",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-10-25T04:14:00Z"
+    },
+    {
+      "sequence": 255,
+      "productCode": "OUT-0071",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-12-01T04:15:00Z"
+    },
+    {
+      "sequence": 256,
+      "productCode": "OUT-0071",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-01-07T04:16:00Z"
+    },
+    {
+      "sequence": 257,
+      "productCode": "OUT-0072",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-02-13T04:17:00Z"
+    },
+    {
+      "sequence": 258,
+      "productCode": "OUT-0072",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-03-22T04:18:00Z"
+    },
+    {
+      "sequence": 259,
+      "productCode": "OUT-0073",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-04-28T04:19:00Z"
+    },
+    {
+      "sequence": 260,
+      "productCode": "OUT-0073",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-06-04T04:20:00Z"
+    },
+    {
+      "sequence": 261,
+      "productCode": "OUT-0074",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-07-11T04:21:00Z"
+    },
+    {
+      "sequence": 262,
+      "productCode": "OUT-0074",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-08-17T04:22:00Z"
+    },
+    {
+      "sequence": 263,
+      "productCode": "OUT-0075",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-09-23T04:23:00Z"
+    },
+    {
+      "sequence": 264,
+      "productCode": "OUT-0075",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-10-30T04:24:00Z"
+    },
+    {
+      "sequence": 265,
+      "productCode": "OUT-0076",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-01-06T04:25:00Z"
+    },
+    {
+      "sequence": 266,
+      "productCode": "OUT-0076",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-02-12T04:26:00Z"
+    },
+    {
+      "sequence": 267,
+      "productCode": "OUT-0077",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-03-20T04:27:00Z"
+    },
+    {
+      "sequence": 268,
+      "productCode": "OUT-0077",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-04-26T04:28:00Z"
+    },
+    {
+      "sequence": 269,
+      "productCode": "OUT-0078",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-06-02T04:29:00Z"
+    },
+    {
+      "sequence": 270,
+      "productCode": "OUT-0078",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-07-09T04:30:00Z"
+    },
+    {
+      "sequence": 271,
+      "productCode": "OUT-0079",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-08-15T04:31:00Z"
+    },
+    {
+      "sequence": 272,
+      "productCode": "OUT-0079",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-09-21T04:32:00Z"
+    },
+    {
+      "sequence": 273,
+      "productCode": "OUT-0080",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-10-28T04:33:00Z"
+    },
+    {
+      "sequence": 274,
+      "productCode": "OUT-0080",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-12-04T04:34:00Z"
+    },
+    {
+      "sequence": 275,
+      "productCode": "OUT-0081",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-01-10T04:35:00Z"
+    },
+    {
+      "sequence": 276,
+      "productCode": "OUT-0081",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-02-16T04:36:00Z"
+    },
+    {
+      "sequence": 277,
+      "productCode": "OUT-0082",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-03-25T04:37:00Z"
+    },
+    {
+      "sequence": 278,
+      "productCode": "OUT-0082",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-05-01T04:38:00Z"
+    },
+    {
+      "sequence": 279,
+      "productCode": "OUT-0083",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-06-07T04:39:00Z"
+    },
+    {
+      "sequence": 280,
+      "productCode": "OUT-0083",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-07-14T04:40:00Z"
+    },
+    {
+      "sequence": 281,
+      "productCode": "OUT-0084",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-08-20T04:41:00Z"
+    },
+    {
+      "sequence": 282,
+      "productCode": "OUT-0084",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-09-26T04:42:00Z"
+    },
+    {
+      "sequence": 283,
+      "productCode": "OUT-0085",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2025-11-02T04:43:00Z"
+    },
+    {
+      "sequence": 284,
+      "productCode": "OUT-0085",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-01-09T04:44:00Z"
+    },
+    {
+      "sequence": 285,
+      "productCode": "OUT-0086",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-02-15T04:45:00Z"
+    },
+    {
+      "sequence": 286,
+      "productCode": "OUT-0086",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-03-23T04:46:00Z"
+    },
+    {
+      "sequence": 287,
+      "productCode": "OUT-0087",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-04-29T04:47:00Z"
+    },
+    {
+      "sequence": 288,
+      "productCode": "OUT-0087",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-06-05T04:48:00Z"
+    },
+    {
+      "sequence": 289,
+      "productCode": "OUT-0088",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-07-12T04:49:00Z"
+    },
+    {
+      "sequence": 290,
+      "productCode": "OUT-0088",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2024-08-18T04:50:00Z"
+    },
+    {
+      "sequence": 291,
+      "productCode": "OUT-0089",
+      "rating": 1,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2024-09-24T04:51:00Z"
+    },
+    {
+      "sequence": 292,
+      "productCode": "OUT-0090",
+      "rating": 4,
+      "title": "Molto pratico sul sentiero",
+      "body": "Comodo da trasportare e pratico nelle soste. La descrizione corrisponde bene all'uso reale.",
+      "createdAtUtc": "2024-10-31T04:52:00Z"
+    },
+    {
+      "sequence": 293,
+      "productCode": "OUT-0091",
+      "rating": 2,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2024-12-07T04:53:00Z"
+    },
+    {
+      "sequence": 294,
+      "productCode": "OUT-0092",
+      "rating": 5,
+      "title": "Molto pratico sul sentiero",
+      "body": "La resa è discreta; per condizioni molto fredde o impegnative sceglierei un modello più specifico.",
+      "createdAtUtc": "2025-01-13T04:54:00Z"
+    },
+    {
+      "sequence": 295,
+      "productCode": "OUT-0093",
+      "rating": 3,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-02-19T04:55:00Z"
+    },
+    {
+      "sequence": 296,
+      "productCode": "OUT-0094",
+      "rating": 1,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-03-28T04:56:00Z"
+    },
+    {
+      "sequence": 297,
+      "productCode": "OUT-0095",
+      "rating": 4,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Montaggio semplice e materiali convincenti. È stato utile anche con un cambio improvviso del meteo.",
+      "createdAtUtc": "2025-05-04T04:57:00Z"
+    },
+    {
+      "sequence": 298,
+      "productCode": "OUT-0096",
+      "rating": 2,
+      "title": "Molto pratico sul sentiero",
+      "body": "L'ho usato durante una traversata e si è dimostrato affidabile. Occupa poco spazio nello zaino.",
+      "createdAtUtc": "2025-06-10T04:58:00Z"
+    },
+    {
+      "sequence": 299,
+      "productCode": "OUT-0097",
+      "rating": 5,
+      "title": "Ha superato la prova della pioggia",
+      "body": "Per un'escursione di più giorni offre un buon equilibrio tra peso, comfort e facilità di manutenzione.",
+      "createdAtUtc": "2025-07-17T04:59:00Z"
+    },
+    {
+      "sequence": 300,
+      "productCode": "OUT-0098",
+      "rating": 3,
+      "title": "Molto pratico sul sentiero",
+      "body": "Dopo diverse uscite mantiene una buona stabilità e non ha mostrato problemi sul terreno irregolare.",
+      "createdAtUtc": "2025-08-23T05:00:00Z"
+    }
+  ],
+  "queries": [
+    {
+      "id": "trekking-leggero",
+      "text": "tenda da trekking leggera e stabile per due persone",
+      "expectedProductCodes": [
+        "OUT-0001",
+        "OUT-0004",
+        "OUT-0003"
+      ]
+    },
+    {
+      "id": "notte-fredda",
+      "text": "sacco a pelo caldo per dormire in montagna sottozero",
+      "expectedProductCodes": [
+        "OUT-0005",
+        "OUT-0007",
+        "OUT-0006"
+      ]
+    },
+    {
+      "id": "pioggia",
+      "text": "giacca impermeabile per escursioni sotto la pioggia",
+      "expectedProductCodes": [
+        "OUT-0017",
+        "OUT-0003",
+        "OUT-0009"
+      ]
+    },
+    {
+      "id": "acqua-sicura",
+      "text": "filtrare acqua di torrente durante un trekking",
+      "expectedProductCodes": [
+        "OUT-0021",
+        "OUT-0023",
+        "OUT-0010"
+      ]
+    },
+    {
+      "id": "orientamento-notturno",
+      "text": "luce rossa e bussola per orientarsi di notte",
+      "expectedProductCodes": [
+        "OUT-0027",
+        "OUT-0028",
+        "OUT-0026"
+      ]
+    },
+    {
+      "id": "campeggio-leggero",
+      "text": "guida digitale per campeggio leggero e attrezzatura essenziale",
+      "expectedProductCodes": [
+        "OUT-0040",
+        "OUT-0039",
+        "OUT-0034"
+      ]
+    }
+  ]
+}
